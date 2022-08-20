@@ -12,6 +12,8 @@ Promised are rare individuals among any race.  There seems to be no genetic comp
 
    The playable species Aasimar and Tiefling are removed from the game.  In their place, this template can be added to any remaining playable species.
 
+   Meta: This template is mostly taking the two published species and gluing them together to create an expanded list of choices at various levels.  Some of the names have been changed for thematic purposes.  It is based on a premise that angels and devils are really made from the same stuff, and there is no well-defined objective boundary between the two concepts. 
+
 *** Creature Type
 
 You are the same creature type as your base species.
@@ -55,16 +57,38 @@ In your younger years, you grow and mature at the same rate as any member of you
 
 Because of your divine destiny, or perhaps in spite of it, you have strong opinions on issues of ethics and morality.  How and when you express those opinions is up to you.  Your alignment may not be true neutral.  Work with your dungeon master to choose an alignment which fits your divine destiny; this need not match your alignment.
 
-
 *** Senses
 
 Perhaps benevolent beings have blessed you with keener senses to root out wickedness, or malevolent forces wish you to navigate easily in shady spaces.  Either way, you have *darkvision*.  You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light.  In darkness you cannot see color, only shades of grey.
 
-If your base species already had *darkvision*, its range extends by 30 feet.
+If your base species already had *darkvision*, its range extends by up to 30 feet, to a maximum of 120 feet.
+
+You retain any other senses and situational modifiers to the *Perception* skill granted by your base species.
+
+*** Skill Proficiencies
+
+You are proficient in the *Religion* skill, plus one of the following:
+- *Deception*
+- *Intimidation*
+- *Persuasion*
+
+This replaces any /permanent/ skill proficiencies normally granted by your base species.
+
+You may still use any /temporary/ skill proficiencies granted by your base species.
+
+*** Saving Throws
+
+Your divine progenitors do not want you to be deterred from seeking and achieving the destiny they have in store for you.  Choose one of the following conditions:
+- /charmed/
+- /frightened/
+
+You have advantage on saving throws to avoid or end the condition upon yourself.
+
+If you have any other situational modifiers to saving throws from your base species, this replaces them.
 
 *** Resistances
 
-    Choose one of the following types of damage; you gain resistance to it.  If your base species is resistant to any types of damage, this resistance replaces it.
+Choose one of the following types of damage; you gain resistance to it.  If your base species is resistant to any types of damage, this resistance replaces it.
 
 - fire
 - necrotic
@@ -100,13 +124,13 @@ Choose one of the following options at 1st level.  If the effect duplicates a na
 **** 3rd level
 
 Choose one of the following options at 3rd level.  If the effect duplicates a named spell, you may also cast the spell using an available spell slot of 2nd level or higher.
-    
-- Rebuke :: You may cast /hellish rebuke/ as a 2nd-level spell.  The type of the damage inflicted by the spell matches the type you innately resist.
+
+- Ascend :: You transform your appearance and temporarily gain functional, spectral wings for 1 minute.  If you already have a flying speed, it increases by 15 feet for the duration of the transformation; otherwise, you have a flying speed equal to your walking speed.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
+- Befuddle :: You may cast /blindness/deafness/.  
+- Chasten :: You may cast /hellish rebuke/ as a 2nd-level spell.  The type of the damage inflicted by the spell matches the type you innately resist, but in all other mechanical respects the spell functions as written.
+- Enrage :: You transform your appearance as divine energy pours out from you for 1 minute; it is particularly prominent around your face and head.  For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet.  While you are transformed, at the end of each of your turns, each creature within 10 feet of you takes damage equal to your proficiency bonus of the type you innately resist.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.  
+- Horrify :: You transform yourself to appear deeply unsettling for 1 minute.  Creatures who are not your allies within 10 feet of you must succeed on a Charisma saving throw (DC 8 + your proficiency bonus + your Charisma modifier) or become frightened of you until the end of your next turn.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
 - Soothe :: You may cast /lesser restoration/.
-- Befuddle :: You may cast /blindness/deafness/.
-- Terrorize :: You transform your appearance to appear deeply unsettling for 1 minute.  Creatures who are not your allies within 10 feet of you must succeed on a Charisma saving throw (DC 8 + your proficiency bonus + your Charisma modifier) or become frightened of you until the end of your next turn.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
-- Blaze :: You transform your appearance as divine energy radiates or pours out from your eyes and mouth for 1 minute.  For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet.  While you are transformed, at the end of each of your turns, each creature within 10 feet of you takes damage equal to your proficiency bonus of the type you innately resist.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
-- Arise :: You transform your appearance and temporarily gain functional, spectral wings for 1 minute.  If you already have a flying speed, it increases by 15 feet for the duration of the transformation; otherwise, you have a flying speed equal to your walking speed.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
 
 **** 5th level
 
