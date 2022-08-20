@@ -41,7 +41,7 @@ In your younger years, you grow and mature at the same rate as any member of you
 
 | Species    | Original maximum | Factor | Promised maximum |
 |------------+------------------+--------+------------------|
-| Dragonborn |               80 |      5 |              140 |
+| Dragonborn |               80 |      6 |              160 |
 | Dwarf      |              400 |      3 |              600 |
 | Elf        |              800 |      1 |              930 |
 | Firbolg    |              500 |      2 |              660 |
@@ -51,6 +51,7 @@ In your younger years, you grow and mature at the same rate as any member of you
 | Half-orc   |               75 |      6 |              150 |
 | Halfling   |              170 |      4 |              280 |
 | Human      |              100 |      5 |              180 |
+| [[Veiz]]   |               85 |      6 |              170 |
 #+TBLFM: $4=floor($2 * (1 + ($3 / 6)) / 10) * 10
     
 *** Alignment
