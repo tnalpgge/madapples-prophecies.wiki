@@ -36,7 +36,7 @@ If your character initiates or participates in allowed situations, but you objec
 
 ** Legend
 
-In general, this is how the matters in the tables below will be treated:
+In general, this is how the matters in the tables below will be approached:
 
 | Symbol             | Meaning                              |
 |--------------------+--------------------------------------|
@@ -48,12 +48,11 @@ But there may be some situational modifiers:
 
 | Modifying Symbol | Additional Conditions                              |
 |------------------+----------------------------------------------------|
-| :handshake:  | All involved players and DM must consent           |
+| :handshake:      | All involved players and DM must consent           |
 | :underage:       | All involved players and characters must be adults |
 | :thinking:       | DM's discretion                                    |
-| :see_no_evil: | Must be shifted in space |
-
-
+| :see_no_evil:    | Must be shifted in space                           |
+| :lock:           | Essential to the TTRPG experience                  |
 
 If not all the situational modifiers can be satisfied, then you should assume one level stricter.  For example, if something is labeled as :dash: :handshake: (may occur if shifted, when all parties consent) but one of the players does not consent, you should treat the situation as forbidden (:x:).
 
@@ -61,56 +60,66 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 
 ** All groups
 
-| Subject Matter                            | Approach                         |
-|-------------------------------------------+-----------------------------------|
-| violence against children                 | :x:                               |
-| rape                                      | :x:                               |
-| sexual assault                            | :x:                               |
-| PC-PC romance                             | :dash: :handshake: :underage: |
-| other bad things happening to adults      | :heavy_check_mark:                |
-| religion and/or spirituality              | :heavy_check_mark:                |
-| brief deprivation of agency               | :heavy_check_mark:                |
-| LGBTQ+ characters                         | :heavy_check_mark:                |
-| making choices with imperfect information | :heavy_check_mark:                |
-| choices with possibly-unforeseen consequences  | :heavy_check_mark:                |
-| disabilities                 | :heavy_check_mark: |
+| Subject Matter                                | Approach                      |
+|-----------------------------------------------+-------------------------------|
+| rape                                          | :x:                           |
+| sexual assault                                | :x:                           |
+| violence against children                     | :x:                           |
+|-----------------------------------------------+-------------------------------|
+| PC-PC romance                                 | :dash: :handshake: :underage: |
+|-----------------------------------------------+-------------------------------|
+| LGBTQ+ characters                             | :heavy_check_mark:            |
+| disabilities                                  | :heavy_check_mark:            |
+| morally questionable behaviors                | :heavy_check_mark:            |
+| religion and/or spirituality                  | :heavy_check_mark:            |
+|-----------------------------------------------+-------------------------------|
+| brief deprivation of agency                   | :heavy_check_mark: :lock:     |
+| choices with possibly-unforeseen consequences | :heavy_check_mark: :lock:     |
+| making choices with imperfect information     | :heavy_check_mark: :lock:     |
+| other bad things happening to adults          | :heavy_check_mark: :lock:     |
 
 ** Groups with children
 
-| Subject Matter            | Approach |
-|---------------------------+-----------|
-| intimate partner physical abuse | :x: |
-| intimate partner emotional abuse | :x: |
-| prolonged deprivation of agency | :x: |
-| torture | :x: |
-| PC-PC bullying | :x: |
-| non-violent bad things happening to children | :x:    |
-| consensual sex | :x: |
-| bigotry | :dash: |
-| NPC-NPC bullying | :dash: |
-| NPC-NPC romance | :dash: :underage: |
-| substance abuse | :dash: :underage: |
-| PC-NPC romance | :dash: :handshake: :underage: |
-| alcohol use | :heavy_check_mark: :underage: :thinking:     |
+| Subject Matter                               | Approach                                 |
+|----------------------------------------------+------------------------------------------|
+| intimate partner physical abuse              | :x:                                      |
+| intimate partner emotional abuse             | :x:                                      |
+| prolonged deprivation of agency              | :x:                                      |
+| torture                                      | :x:                                      |
+| PC-PC bullying                               | :x:                                      |
+| non-violent bad things happening to children | :x:                                      |
+| consensual sex                               | :x:                                      |
+|----------------------------------------------+------------------------------------------|
+| bigotry                                      | :dash:                                   |
+| NPC-NPC bullying                             | :dash:                                   |
+|----------------------------------------------+------------------------------------------|
+| NPC-NPC romance                              | :dash: :underage:                        |
+| substance abuse                              | :dash: :underage:                        |
+| PC-NPC romance                               | :dash: :handshake: :underage:            |
+|----------------------------------------------+------------------------------------------|
+| alcohol use                                  | :heavy_check_mark: :underage: :thinking: |
 
 
 ** Groups with only adults
 
-| Subject Matter            | Approach |
-|---------------------------+-----------|
-| intimate partner physical abuse | :dash: |
-| intimate partner emotional abuse | :dash: |
-| prolonged deprivation of agency | :dash: |
-| torture | :dash: |
-| non-violent bad things happening to children | :dash: |
-| consensual sex | :dash: :underage: :see_no_evil: :thinking: |
-| PC-NPC romance | :dash: :handshake: |
-| PC-PC bullying | :heavy_check_mark: :handshake: |
-| NPC-NPC romance | :heavy_check_mark: :underage: |
-| bigotry | :heavy_check_mark: |
-| NPC-NPC bullying | :heavy_check_mark: |
-| alcohol use | :heavy_check_mark: |
-| substance abuse | :heavy_check_mark: |
+| Subject Matter                               | Approach                                   |
+|----------------------------------------------+--------------------------------------------|
+| intimate partner emotional abuse             | :dash:                                     |
+| intimate partner physical abuse              | :dash:                                     |
+| non-violent bad things happening to children | :dash:                                     |
+| prolonged deprivation of agency              | :dash:                                     |
+| torture                                      | :dash:                                     |
+|----------------------------------------------+--------------------------------------------|
+| PC-NPC romance                               | :dash: :handshake: :underage:              |
+| consensual sex                               | :dash: :underage: :see_no_evil: :thinking: |
+|----------------------------------------------+--------------------------------------------|
+| NPC-NPC bullying                             | :heavy_check_mark:                         |
+| alcohol use                                  | :heavy_check_mark:                         |
+| bigotry                                      | :heavy_check_mark:                         |
+| substance abuse                              | :heavy_check_mark:                         |
+|----------------------------------------------+--------------------------------------------|
+| NPC-NPC romance                              | :heavy_check_mark: :underage:              |
+| PC-PC bullying                               | :heavy_check_mark: :handshake:             |
 
 ** Other events, situations, or topics
 
