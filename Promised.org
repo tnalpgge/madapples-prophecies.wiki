@@ -60,7 +60,7 @@ Because of your divine destiny, or perhaps in spite of it, you have strong opini
 
 Perhaps benevolent beings have blessed you with keener senses to root out wickedness, or malevolent forces wish you to navigate easily in shady spaces.  Either way, you have *darkvision*.  You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light.  In darkness you cannot see color, only shades of grey.
 
-If your base species already had *darkvision,* its range extends by 30 feet.
+If your base species already had *darkvision*, its range extends by 30 feet.
 
 *** Resistances
 
@@ -106,7 +106,7 @@ Choose one of the following options at 3rd level.  If the effect duplicates a na
 - Befuddle :: You may cast /blindness/deafness/.
 - Terrorize :: You transform your appearance to appear deeply unsettling for 1 minute.  Creatures who are not your allies within 10 feet of you must succeed on a Charisma saving throw (DC 8 + your proficiency bonus + your Charisma modifier) or become frightened of you until the end of your next turn.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
 - Blaze :: You transform your appearance as divine energy radiates or pours out from your eyes and mouth for 1 minute.  For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet.  While you are transformed, at the end of each of your turns, each creature within 10 feet of you takes damage equal to your proficiency bonus of the type you innately resist.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
-- Arise :: You transform your appearance and temporarily gain functional, spectral wings for 1 minute.  If you already have a flying speed, it increases by 10 feet for the duration of the transformation; otherwise, you have a flying speed equal to your walking speed.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
+- Arise :: You transform your appearance and temporarily gain functional, spectral wings for 1 minute.  If you already have a flying speed, it increases by 15 feet for the duration of the transformation; otherwise, you have a flying speed equal to your walking speed.  Until the transformation ends, once per turn when you deal damage to a target with an attack or spell, you may deal extra damage equal to your proficiency bonus of the type you innately resist.
 
 **** 5th level
 
