@@ -6,5 +6,5 @@ In the pages in this section, please assume the following unless stated otherwis
 
 * Pages
 
-- [[Expectations]]
+- [[Expectations for Players]]
 - [[Player Safety]]
