@@ -42,7 +42,7 @@ In general, this is how the matters in the tables below will be treated:
 |--------------------+--------------------------------------|
 | :x:                | Forbidden                            |
 | :dash:             | Shifted                              |
-| :white-check-mark: | Allowed                              |
+| :heavy_check_mark: | Allowed                              |
 
 But there may be some situational modifiers:
 
@@ -64,13 +64,13 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | rape                                      | :x:                               |
 | sexual assault                            | :x:                               |
 | PC-PC romance                             | :dash: :handshake: :underage: |
-| other bad things happening to adults      | :white-check-mark:                |
-| religion and/or spirituality              | :white-check-mark:                |
-| brief deprivation of agency               | :white-check-mark:                |
-| LGBTQ+ characters                         | :white-check-mark:                |
-| making choices with imperfect information | :white-check-mark:                |
-| choices with possibly-unforeseen consequences  | :white-check-mark:                |
-| disabilities                 | :white-check-mark: |
+| other bad things happening to adults      | :heavy_check_mark:                |
+| religion and/or spirituality              | :heavy_check_mark:                |
+| brief deprivation of agency               | :heavy_check_mark:                |
+| LGBTQ+ characters                         | :heavy_check_mark:                |
+| making choices with imperfect information | :heavy_check_mark:                |
+| choices with possibly-unforeseen consequences  | :heavy_check_mark:                |
+| disabilities                 | :heavy_check_mark: |
 
 ** Groups with children
 
@@ -87,7 +87,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | NPC-NPC romance | :dash: :underage: |
 | substance abuse | :dash: :underage: |
 | PC-NPC romance | :dash: :handshake: :underage: |
-| alcohol use | :white-check-mark: :underage: :thinking:     |
+| alcohol use | :heavy_check_mark: :underage: :thinking:     |
 
 
 ** Groups with only adults
@@ -100,12 +100,12 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | torture | :dash: |
 | non-violent bad things happening to children | :dash: |
 | PC-NPC romance | :dash: :handshake: |
-| PC-PC bullying | :white-check-mark: :handshake: |
-| NPC-NPC romance | :white-check-mark: :underage: |
-| bigotry | :white-check-mark: |
-| NPC-NPC bullying | :white-check-mark: |
-| alcohol use | :white-check-mark: |
-| substance abuse | :white-check-mark: |
+| PC-PC bullying | :heavy_check_mark: :handshake: |
+| NPC-NPC romance | :heavy_check_mark: :underage: |
+| bigotry | :heavy_check_mark: |
+| NPC-NPC bullying | :heavy_check_mark: |
+| alcohol use | :heavy_check_mark: |
+| substance abuse | :heavy_check_mark: |
 
 ** Other events, situations, or topics
 
