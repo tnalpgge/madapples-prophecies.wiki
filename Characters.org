@@ -33,7 +33,7 @@ Players may choose these third-party races:
 Players may choose from these homebrew races:
 
 - [[Promised]], a template which combines and replaces both Aasimar and Tiefling
-- [[./Veiz]], humanoids who resemble wolves or dogs
+- [[Veiz]], humanoids who resemble wolves, coyotes, or dogs
 - [[./Vodshi]], humanoids who resemble bears
 
 In terms of party composition, Promised counts as *both* its base species and Promised.
