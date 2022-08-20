@@ -3,3 +3,8 @@ In the pages in this section, please assume the following unless stated otherwis
 - *I/me/my* refers to the game master;
 - *you/your* refers to the player reading this page;
 - *we/us/our* and *the group* refer to the game master plus /any or all/ of the players.
+
+* Pages
+
+- [[Expectations]]
+- [[Player Safety]]
