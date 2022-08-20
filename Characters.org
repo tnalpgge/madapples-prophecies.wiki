@@ -32,13 +32,13 @@ Players may choose these third-party races:
 
 Players may choose from these homebrew races:
 
-- [[./Promised]], a template which combines and replaces both Aasimar and Tiefling
+- [[Promised]], a template which combines and replaces both Aasimar and Tiefling
 - [[./Veiz]], humanoids who resemble wolves or dogs
 - [[./Vodshi]], humanoids who resemble bears
 
 In terms of party composition, Promised counts as *both* its base species and Promised.
 
-Your chosen race may affect how NPCs treat your character.  A full-blooded orc in a mostly-human settlement may draw more than just suspicious glances.
+Your chosen race may affect how NPCs treat your character.  A full-blooded orc in a mostly-human settlement may draw more than just suspicious glances!
 
 * Creating your character
 
