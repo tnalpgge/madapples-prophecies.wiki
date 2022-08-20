@@ -108,9 +108,8 @@ The Ivtok-vodshi hail from harsher and less forgiving polar climates and mountai
 
 ** Raa-vodshi
 
-The Raa-vodshi come from warmer and sometimes tropical climates, where both food is abundant -- and so is the competition for it.  Their bodies tend to be shorter and thinner, their hides are not as loose, and their fur tends to be shorter, smoother, and nearly black in color.
+The Raa-vodshi come from warmer and sometimes tropical climates where food is abundant -- and so is the competition for it.  Their bodies tend to be shorter and thinner, their hides are not as loose, and their fur tends to be shorter, smoother, and nearly black in color.
 
 *Ability Scores.*  Increase your Charisma or one other ability score that you have not already increased by 1.
 
 *Cool Customer.* You have advantage on ability checks and saving throws related to extreme heat and magical fire effects.  This confers no resistance against fire damage.
-
