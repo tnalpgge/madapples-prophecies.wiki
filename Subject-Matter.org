@@ -1,0 +1,113 @@
+Some topics or situations are comfortable for some people but not others.  These pages identify those topics and situations, and discuss how we will deal with them (if at all).  These pages should be updated to remain current with the group dynamics.
+
+*These guidelines apply equally to both the game master and the players!*
+
+* Definitions
+
+** Forbidden
+
+These events, situations, or topics will not be depicted where the characters can see they are occurring.  They will not be depicted where the characters could see that they have ever occurred.  *Ambiguity about them is forbidden for all participants.*  They are not occurring now, they did not occur in the past, and there will be no discoverable evidence to support that they ever occurred.  Players must not perpetrate these events or situations through their characters, and must not write these events, situations, or topics into their backstories.
+
+** Shifted or off-camera
+
+Not in direct view of the characters.  The events or situations may occur in a location where the characters cannot directly observe them.  They may also occur at a time when the characters cannot directly observe them.
+
+Events may be shifted in space and/or time.  Some topics must be shifted in both if they do appear.
+
+Character backstory may include these events or situations, as long as they are not specifically forbidden.
+
+*** Shifted in space
+
+The characters may be aware that a certain situation is occurring by indirectly perceiving it in real time.  For example, they may hear certain sounds suggesting the situation in another room.
+
+*** Shifted in time
+
+The characters may be aware that a certain situation occurred in the past by receiving information or discovering evidence about them.  For example, an NPC may describe events of the recent past, or speculate about events in the near future that seem likely.
+
+** Allowed or on-camera
+
+In direct view of the characters, happening in real-time.  This does not represent a guarantee that such events, topics, situations will appear in any given session, only that they are not forbidden and there is no requirement that they must be shifted to off-camera.  The DM may introduce the element, or a player may introduce it.
+
+If any of the situations listed as allowed below present difficulties for you /as a player/, *speak up now* and we can work to accommodate you.
+
+If your character initiates or participates in allowed situations, but you object when your character is on the "wrong end" of them, then you do not actually have a problem with their existence in the world.
+
+* Quick reference
+
+** Legend
+
+In general, this is how the matters in the tables below will be treated:
+
+| Symbol             | Meaning                              |
+|--------------------+--------------------------------------|
+| :x:                | Forbidden                            |
+| :dash:             | Shifted                              |
+| :white_check_mark: | Allowed                              |
+
+But there may be some situational modifiers:
+
+| Modifying Symbol | Additional Conditions                              |
+|------------------+----------------------------------------------------|
+| :shaking_hands:  | All involved players and DM must consent           |
+| :underage:       | All involved players and characters must be adults |
+| :thinking:       | DM's discretion                                    |
+
+If not all the situational modifiers can be satisfied, then you should assume one level stricter.  For example, if something is labeled as :dash: :shaking_hands: (may occur if shifted, when all parties consent) but one of the players does not consent, you should treat the situation as forbidden (:x:).
+
+Consent is never assumed.  A person must grant consent clearly and explicitly, unimpaired and not under duress.  They may withdraw the consent at any time.  If they do withdraw it, honor the withdrawal immediately.
+
+** All groups
+
+| Subject Matter                            | Treatment                         |
+|-------------------------------------------+-----------------------------------|
+| violence against children                 | :x:                               |
+| rape                                      | :x:                               |
+| sexual assault                            | :x:                               |
+| PC-PC romance                             | :dash: :shaking_hands: :underage: |
+| other bad things happening to adults      | :white_check_mark:                |
+| religion and/or spirituality              | :white_check_mark:                |
+| brief deprivation of agency               | :white_check_mark:                |
+| LGBTQ+ characters                         | :white_check_mark:                |
+| making choices with imperfect information | :white_check_mark:                |
+| choices with possibly-unforeseen consequences  | :white_check_mark:                |
+| disabilities                 | :white_check_mark: |
+
+** Groups with children
+
+| Subject Matter            | Treatment |
+|---------------------------+-----------|
+| intimate partner physical abuse | :x: |
+| intimate partner emotional abuse | :x: |
+| prolonged deprivation of agency | :x: |
+| torture | :x: |
+| PC-PC bullying | :x: |
+| non-violent bad things happening to children | :x:    |
+| bigotry | :dash: |
+| NPC-NPC bullying | :dash: |
+| NPC-NPC romance | :dash: :underage: |
+| substance abuse | :dash: :underage: |
+| PC-NPC romance | :dash: :shaking_hands: :underage: |
+| alcohol use | :white_check_mark: :underage: :thinking:     |
+
+
+** Groups with only adults
+
+| Subject Matter            | Treatment |
+|---------------------------+-----------|
+| intimate partner physical abuse | :dash: |
+| intimate partner emotional abuse | :dash: |
+| prolonged deprivation of agency | :dash: |
+| torture | :dash: |
+| non-violent bad things happening to children | :dash: |
+| PC-NPC romance | :dash: :shaking_hands: |
+| PC-PC bullying | :white_check_mark: :shaking_hands: |
+| NPC-NPC romance | :white_check_mark: :underage: |
+| bigotry | :white_check_mark: |
+| NPC-NPC bullying | :white_check_mark: |
+| alcohol use | :white_check_mark: |
+| substance abuse | :white_check_mark: |
+
+** Other events, situations, or topics
+
+If it is not mentioned here, then we haven't encountered it and/or nobody has mentioned it.  Discuss with the group before introducing the element so that it can be properly classified.  Open, honest communication is a good first step.
+
