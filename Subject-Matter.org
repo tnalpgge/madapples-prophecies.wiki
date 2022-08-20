@@ -58,7 +58,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 
 ** All groups
 
-| Subject Matter                            | Treatment                         |
+| Subject Matter                            | Approach                         |
 |-------------------------------------------+-----------------------------------|
 | violence against children                 | :x:                               |
 | rape                                      | :x:                               |
@@ -74,7 +74,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 
 ** Groups with children
 
-| Subject Matter            | Treatment |
+| Subject Matter            | Approach |
 |---------------------------+-----------|
 | intimate partner physical abuse | :x: |
 | intimate partner emotional abuse | :x: |
@@ -92,7 +92,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 
 ** Groups with only adults
 
-| Subject Matter            | Treatment |
+| Subject Matter            | Approach |
 |---------------------------+-----------|
 | intimate partner physical abuse | :dash: |
 | intimate partner emotional abuse | :dash: |
