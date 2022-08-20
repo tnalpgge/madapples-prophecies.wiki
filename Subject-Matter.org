@@ -51,6 +51,9 @@ But there may be some situational modifiers:
 | :handshake:  | All involved players and DM must consent           |
 | :underage:       | All involved players and characters must be adults |
 | :thinking:       | DM's discretion                                    |
+| :see_no_evil: | Must be shifted in space |
+
+
 
 If not all the situational modifiers can be satisfied, then you should assume one level stricter.  For example, if something is labeled as :dash: :handshake: (may occur if shifted, when all parties consent) but one of the players does not consent, you should treat the situation as forbidden (:x:).
 
@@ -82,6 +85,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | torture | :x: |
 | PC-PC bullying | :x: |
 | non-violent bad things happening to children | :x:    |
+| consensual sex | :x: |
 | bigotry | :dash: |
 | NPC-NPC bullying | :dash: |
 | NPC-NPC romance | :dash: :underage: |
@@ -99,6 +103,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | prolonged deprivation of agency | :dash: |
 | torture | :dash: |
 | non-violent bad things happening to children | :dash: |
+| consensual sex | :dash: :underage: :see_no_evil: :thinking: |
 | PC-NPC romance | :dash: :handshake: |
 | PC-PC bullying | :heavy_check_mark: :handshake: |
 | NPC-NPC romance | :heavy_check_mark: :underage: |
