@@ -1,21 +1,21 @@
 Your party have been working together for a little while at least, and you do not obviously hate each other.  (You don't necessarily regard each other as friends, but you have some sort of working relationship that is generally not hostile.  It's totally fine if you're actually friends!)  If your party were sitting around the table, you would be able to describe your character's relationships with the person on your left and the person on your right, and their stories would corroborate yours, approximately.  You may have relationships with the other characters in the party that you can describe in detail.  But at a minimum you must have at least two.
 
-Be prepared to answer any of the following questions about the relationship between your character (X) and another character (Y).  The answers will be written down and considered well-known among all the characters in the group.
+Be prepared to answer at least some of the following questions about the relationship between your character (X) and another character (Y).  The answers will be written down and considered well-known among all the characters in the group.  Select at least one pair of questions for each other character in the group.
 
 | Your character (X)                                                              | Another character (Y)                                                                  |
 |---------------------------------------------------------------------------------+----------------------------------------------------------------------------------------|
-| What secret did Y learn about X?                                                | How did Y learn that secret about X?                                                   |
+| What secret about X did Y learn?                                                | How did Y learn that secret about X?                                                   |
 | What grave mistake did X make in their past?                                    | How did Y help X cover up or deal with that mistake?                                   |
 | What difficult situation led X to seek out Y for advice?                        | What advice did Y give to X regarding the situation?                                   |
-| What important personage did Y introduce to X?                                  | How does Y know this important personage, and why was introducing them to X necessary? |
-| What misdeed did Y discover X performing?                                       | How did Y catch X performing it, and how did Y react to it?                            |
+| What important personage was X introduced to by Y?                              | How does Y know this important personage, and why was introducing them to X necessary? |
+| What misdeed did X perform that Y discovered?                                   | How did Y catch X performing it, and how did Y react to it?                            |
 | What life-altering mistake did X almost make?                                   | How did Y prevent X from making it?                                                    |
 | What life-threatening situation was X recently in?                              | How did Y save X from that situation?                                                  |
 | What item of great importance did X lose, and what did it mean to them?         | How and where did Y find that item?  Did they return it to X?                          |
 | Why did X recently borrow a considerable sum of money from Y?                   | Does Y expect X to repay?  If not by money, then how?                                  |
 | What action, that X had been considering for a while, did they finally perform? | How did Y inspire X to finally act upon it?                                            |
 
-Regardless of the relationship between your character and others, you may still have additional dark secrets, relationships, or unresolved conflicts above and beyond this minimum.  If you want the DM to incorporate that into the ongoingg campaign, then be sure to inform the DM.
+Regardless of the relationship between your character and others, you may still have additional dark secrets, relationships, or unresolved conflicts above and beyond this minimum.  If you want the DM to incorporate that into the ongoing campaign, then be sure to inform the DM.
 
 The DM is prepared to reward players who put effort into their character's backstory, personality, bonds, flaws, and possible future roleplaying possibilities!
 
