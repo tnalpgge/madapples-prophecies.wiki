@@ -8,7 +8,7 @@ Character options from other sources are generally discouraged, but players are 
 
 * Coordinate with other players
 
-  Please coordinate with other players before choosing character classes.  If the DM's child ("The Cub") is a player in your group, please let them have first choice on a character concept when it conflicts with yours.  Similarly, any other children who are present should get higher priority for their character concepts, because we want them to enjoy the game.  The DM's Lovely Wife gets to negotiate with the other players like the adult she is. :smile:
+  Please coordinate with other players before choosing character classes.  If the DM's child ("The Cub") is a player in your group, please let them have first choice on a character concept when it conflicts with yours.  Similarly, any other children who are present should get higher priority for their character concepts, because we want them to enjoy the game.  If the DM's Lovely Wife is in the group, she gets to negotiate with the other players like the adult she is. :smile:
 
 * Prepare a backup plan
 
@@ -34,7 +34,7 @@ Players may choose from these homebrew races:
 
 - [[Promised]], a template which combines and replaces both Aasimar and Tiefling
 - [[Veiz]], humanoids who resemble wolves, coyotes, or dogs
-- [[./Vodshi]], humanoids who resemble bears
+- [[Vodshi]], humanoids who resemble bears
 
 In terms of party composition, Promised counts as *both* its base species and Promised.
 
@@ -82,3 +82,7 @@ These are only guidelines.  *Ultimately, your character's name is up to you.*  R
 Initially, your character may not be evil.  If it makes for a compelling story arc, you may be able to work with the DM to shift your character's alignment over time.
 
 Alignments are not hard-and-fast rules.  Even two characters of the same alignment can have very contentious disagreements over a situation, that could even escalate to violence.  But you should not totally ignore your character's alignment either.  For characters with deities or oaths, the consequences for deviation may be more severe.  Let it be an initial rough sketch of your character's morals, ethics, and principles.  If it changes shape over time, that's fine.  Perhaps your character does experience something profound that could shift their alignment significantly; that process could be a very interesting story unto itself!
+
+* Next steps
+
+Now that you've created your character in a vacuum, you get to build some [[Character Description]] to explore their relationship with the world and the other characters in the party!  If the DM likes what you've done, you may even get bonuses above and beyond what the rules would normally allow...

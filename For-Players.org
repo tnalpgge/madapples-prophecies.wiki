@@ -1,13 +1,16 @@
 In the pages in this section, please assume the following unless stated otherwise:
 
-- *I/me/my* refers to the game master;
-- *you/your* refers to the player reading this page;
-- *we/us/our* and *the group* refer to the game master plus /any or all/ of the players.
+- *I/me/my*, *DM*, or *GM*  refers to the dungeon master or game master
+- *you/your* refers to the player reading this page
+- *we/us/our* and *the group* refer to the game master plus /any or all/ of the players
 
-* Pages
+* The social contract
 
-- [[Expectations for Participants]]
-- [[Player Safety]]
-- [[Sensitive Subject Matter]]
-- [[Player versus Player]]
+- [[Expectations for Participants]] :: Stacking the deck for success
+- [[Player Safety]] :: Maximizing the good drama while minimizing the bad
+- [[Sensitive Subject Matter]] :: How we approach difficult topics
 
+* In-game situations
+
+- [[Player versus Player]] :: In-character mutual antagonism...or attraction!
+- [[Combat]] :: How the DM wants to run combats

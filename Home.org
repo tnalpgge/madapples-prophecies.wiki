@@ -1,1 +1,14 @@
-Welcome to the madapples-prophecies wiki!
+Welcome to the madapples-prophecies wiki!  It's a cheap and easy web site for at least one [[https://dnd.wizards.com/][Dungeons & Dragons]] campaign in a homebrew setting.
+
+* Starting Points
+
+- [[For Players]] :: For the people who play the game
+- [[Characters]] :: Creating a character for the campaign
+- [[Gazetteer]] :: About the homebrew setting
+
+* Meta
+
+- [[https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax][Basic writing and formatting syntax]]
+- [[https://github.com/github/markup][Github Markup library]]
+- [[https://orgmode.org/][Org mode]]
+
