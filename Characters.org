@@ -53,6 +53,7 @@ No character is socially inept, forgetful, dim-witted, waifish, absent-minded, c
 In the setting the DM has prepared, humans and half-humans will tend to have names reflecting a certain set of national origins or ethnicities.  Half-humans will tend to have either a given name or a surname from their human side, but not both.  Non-humans will tend to have names strongly associated with their race.
 
 If you play a human or half-human, consider names from these ethnicities or regions:
+
 | Flavor                                | PHB        | XGtE          | Other                   |
 |---------------------------------------+------------+---------------+-------------------------|
 | similar to the nation where you start | Calishite  | Arabic        | Hellenic                |
@@ -61,9 +62,10 @@ If you play a human or half-human, consider names from these ethnicities or regi
 |                                       |            | Roman         | other Western European  |
 |                                       |            | Spanish       |                         |
 |---------------------------------------+------------+---------------+-------------------------|
-| possibly from a rival nation          | Damaran    | German        | other Eastern European  |
-|                                       | Rashemi    | Norse         | other Northern European |
-|                                       |            | Slavic        |                         |
+| possibly from a rival nation          | Damaran    | German        | other Central Asian     |
+|                                       | Rashemi    | Norse         | other Eastern European  |
+|                                       |            | Slavic        | other Northern European |
+|                                       |            | Turkic        |                         |
 |---------------------------------------+------------+---------------+-------------------------|
 | foreign but not exotic                | Chondathan | Celtic        | other Middle-Eastern    |
 |                                       | Illuskan   | English       | other South Asian       |
