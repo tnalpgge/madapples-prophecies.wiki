@@ -1,0 +1,4 @@
+About the setting.
+
+- [[Gazetteer]] :: Known nations and cities
+- [[Pantheon]] :: What people worship

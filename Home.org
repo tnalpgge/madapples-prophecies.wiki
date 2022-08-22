@@ -4,7 +4,7 @@ Welcome to the madapples-prophecies wiki!  It's a cheap and easy web site for at
 
 - [[For Players]] :: For the people who play the game
 - [[Characters]] :: Creating a character for the campaign
-- [[Gazetteer]] :: About the homebrew setting
+- [[Lore]] :: About the homebrew setting
 
 * Meta
 
