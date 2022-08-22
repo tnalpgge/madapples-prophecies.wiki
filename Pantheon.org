@@ -8,7 +8,7 @@ This is not a complete list!
 | Kelemvor     | LN        | Death, Grave     | cycle of life, death at the appropriate time       |
 | Khulbogaurr  | CE        | Death, War       | conflict, aggression                               |
 | Qhetia       | NG        | Life, Peace      | civilization, community, hearth, home, hospitality |
+| Silvanus     | N         | Nature           | wilderness                                         |
 | Stiggaahai   | LE        | Order, War       | tyrannical order, war                              |
 | Thexingazyar | NE        | War              | cruelty, oppression                                |
 | Vuangonosh   | N         | Nature           | hunting and gathering                              |
-
