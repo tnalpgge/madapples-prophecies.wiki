@@ -33,7 +33,7 @@ Each month has 36 days, when the moon Ashourina displays its first crescent afte
 
 * Days of the Week
 
-The world does not remember what the days of the week were, or even how many days were in a week before the last coincidence of all three moons.  But by most reckoning, the first day after that coincidence was the first day of the first week of the first month of the year 0.
+The world does not remember what the days of the week were, or even how many days were in a week before the last coincidence of all three moons.  But by most reckoning, the first day after that coincidence was the first day of the first week of the first month of the year 1.
 
 1. Gemesh
 2. Nin
@@ -42,3 +42,71 @@ The world does not remember what the days of the week were, or even how many day
 5. Bittat
 6. Antum
 7. Ilusha
+
+* Visualizing the Calendar
+
+1. Visit <https://donjon.bin.sh/fantasy/calendar/>
+2. Switch to the *Save/Restore* tab.
+3. Paste in the block of JSON code below.
+4. Scroll through the years and months!
+
+#+begin_src js
+{
+   "events" : 1,
+   "first_day" : 0,
+   "lunar_cyc" : {
+      "Ashourina" : 36,
+      "Nasibin" : 70,
+      "Osmet" : 613
+   },
+   "lunar_shf" : {
+      "Ashourina" : 0,
+      "Nasibin" : 0,
+      "Osmet" : 0
+   },
+   "month_len" : {
+      "Arbasut" : 36,
+      "Dendera" : 36,
+      "Jendayi" : 36,
+      "Kasmut" : 36,
+      "Maanai" : 36,
+      "Nanefru" : 36,
+      "Olabisi" : 36,
+      "Sekhma" : 36,
+      "Tahirah" : 36,
+      "Zaliki" : 36
+   },
+   "months" : [
+      "Olabisi",
+      "Dendera",
+      "Arbasut",
+      "Sekhma",
+      "Nanefru",
+      "Tahirah",
+      "Kasmut",
+      "Zaliki",
+      "Maanai",
+      "Jendayi"
+   ],
+   "moons" : [
+      "Ashourina",
+      "Nasibin",
+      "Osmet"
+   ],
+   "n_months" : 10,
+   "n_moons" : 3,
+   "notes" : {},
+   "week_len" : 7,
+   "weekdays" : [
+      "Gemesh",
+      "Nin",
+      "Ummi",
+      "Enana",
+      "Bittat",
+      "Antum",
+      "Ilusha"
+   ],
+   "year" : 853,
+   "year_len" : 360
+}
+#+end_src
