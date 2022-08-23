@@ -24,7 +24,9 @@ In its own affairs, the Duchy of Raskot is a hereditary monarchy with strict bir
 | Count / Countess | Your Excellency          |
 | Baron / Baroness | Your Lordship / Ladyship |
 
- Below the nobility are some regional governors, who typically have offices in small cities or large towns.  Some governors recruit satraps who typically serve a handful of towns and their associated villages.  Requests from individuals rarely make it to the nobility unless going through all the appropriate levels of government first.  Of course knowing the right people and dropping some coin in the right places can make certain requests much more (or less) likely to be heard than others...
+
+Below the nobility are some regional governors, who typically have offices in small cities or large towns.  Some governors recruit satraps who typically serve a handful of towns and their associated villages.  Requests from individuals rarely make it to the nobility unless going through all the appropriate levels of government first.  Of course knowing the right people and dropping some coin in the right places can make certain requests much more (or less) likely to be heard than others...
+
 
 | Years        | House   | Ruler(s)                                           |
 |--------------+---------+----------------------------------------------------|
