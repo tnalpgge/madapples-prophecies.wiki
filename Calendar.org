@@ -6,7 +6,7 @@ Nasibin appears to be about one-half the diameter of Ashourina.  It has a cycle 
 
 The smallest of the moons, Osmet, has a cycle of 613 days.  It appears pale and golden in the sky.  
 
-Ashourina and Nasibin are in new phase with each other every 1,260 days (3 years, 180 days, exactly 3½ years).  Many of the countries or organized religions of the world have some sort of festival, observance, or event at this interval.
+Ashourina and Nasibin are in new phase with each other every 1,260 days (3 years, 180 days).  Many of the countries or organized religions of the world have some sort of festival, observance, or event at this interval.
 
 Ashourina and Osmet are in new phase with each other every 22,068 days (61 years, 108 days).  Many cultures consider an occasion to be quite auspicious when it coincides with this event.  Anything or anyone that lasts for this duration is often considered to exhibit considerable wisdom and maybe a little transmissible luck; either way, suitable respect must be paid.
 
@@ -16,7 +16,7 @@ All three moons are in new phase together every 772,380 days (2145 years, 180 da
 
 * Months of the Year
 
-Each month has 36 days, when the moon Ashourina displays its first crescent after its new phase.
+Each month has 36 days.  The first day of the month is when the moon Ashourina displays its first crescent after its new phase.
 
 | Number | Month   | Northern hemisphere   | Southern hemisphere   |
 |--------+---------+-----------------------+-----------------------|
