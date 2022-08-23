@@ -5,7 +5,7 @@ This is not a complete list!
 | Deity        | Alignment | Domain(s)        | Portfolio                                          |
 |--------------+-----------+------------------+----------------------------------------------------|
 | Agbin        | LN        | Knowledge, Order | contracts, laws                                    |
-| Kelemvor     | LN        | Death, Grave     | cycle of life, death at the appropriate time       |
+| Kelemvor     | LN        | Death, Grave     | death as part of the cycle of life, purging undead |
 | Khulbogaurr  | CE        | Death, War       | conflict, aggression                               |
 | Qhetia       | NG        | Life, Peace      | civilization, community, hearth, home, hospitality |
 | Silvanus     | N         | Nature           | wilderness                                         |
