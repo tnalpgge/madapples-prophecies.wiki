@@ -26,6 +26,19 @@ In its own affairs, the Duchy of Raskot is a hereditary monarchy with strict bir
 
  Below the nobility are some regional governors, who typically have offices in small cities or large towns.  Some governors recruit satraps who typically serve a handful of towns and their associated villages.  Requests from individuals rarely make it to the nobility unless going through all the appropriate levels of government first.  Of course knowing the right people and dropping some coin in the right places can make certain requests much more (or less) likely to be heard than others...
 
+| Years        | House   | Ruler(s)                                           |
+|--------------+---------+----------------------------------------------------|
+| 427-431 E.P. | Turel   | Duke Adalberto & Duchess Calista Pilar Branca      |
+| 431-474 E.P. | Turel   | Duke Nicodemo & Duchess Tania Tereza               |
+| 474-542 E.P. | Deniau  | Duke Gaël & Prince Consort Jean-Michel             |
+| 542-558 E.P. | Deniau  | Duchess Hélène                                     |
+| 558-574 E.P. | Deniau  | Duchess Lucrèce-Isabelle                           |
+| 574-598 E.P. | Vesnia  | Duchess Ateia & Duke Herius                        |
+| 598-620 E.P. | Vesnia  | Duchess Petellia & Prince Consort Julianus         |
+| 620-647 E.P. | Palamas | Duke Leo Saurakius & Prince Consort Beatus Zonaras |
+| 647-675 E.P. | Palamas | Duke Georgios Melodus                              |
+| 675-    E.P. | Palamas | Duke Volusian Gregoras & Duchess Valeria Psella    |
+
 * Military
 
 Raskot conscripts its military from the population of serfs.  How well-trained and equipped they are varies widely, depending on the particular noble family who employs them.  Officers are always drawn from the ranks of the nobility, and they seldom lead from the front.  It has been said more than once that the best defense of Raskot is their considerable agricultural prosperity, shared with neighboring realms.
@@ -55,6 +68,20 @@ The noble families of the area have taken it upon themselves to speak for their 
 The nobles are well aware of the Raskotian reputation for abundant (if thirsty) crops, considerable expertise in agriculture, irrigation, sailing, wind power, fishing, and aquaculture.  These assets and associated reputation form the backbone of the trade relations they pursue with neighbors and allies.  Official Raskotian diplomacy is, at its heart, based around the preservation of reputation, and possibly the associated practices and expertise.
 
 * Counties
+
+The Counties of the Duchy bear the names of the noble families to which they are granted.  The Duke and Duchess can rearrange who owns what as they see fit, but very few rulers have used such authority flagrantly, knowing that their vassals have considerable power to raise and direct armies.
+
+- Belounis
+- Camagás
+- Deniau
+- Gabarretta
+- Idrissi
+- Lourens
+- Palamas
+- Sardar
+- Turel
+- Vesnia
+- Zamorano
 
 ** County of Camagás
 
