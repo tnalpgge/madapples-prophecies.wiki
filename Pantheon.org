@@ -2,12 +2,12 @@ This is not a complete list!
 
 * Quick Reference
 
-| Deity        | Epithets                  | Alignment | Lucky Number | Domain(s)        | Portfolio                                          |
-|--------------+---------------------------+-----------+--------------+------------------+----------------------------------------------------|
-| Agbin        |                           | LN        |            1 | Knowledge, Order | contracts, laws                                    |
-| Expiresh     |                           | LN        |           70 | Death            | death as part of the cycle of life, purging undead |
-| Khulbogaurr  |                           | CE        |           20 | Death, War       | conflict, aggression                               |
-| Qhetia       | The (Most) Merciful (One) | LG        |          100 | Life, Peace      | civilization, community, hearth, home              |
-| Stiggaahai   |                           | LE        |           60 | Order, War       | tyrannical order, war                              |
-| Thexingazyar | Old Sawbones              | NE        |          400 | War              | cruelty, oppression                                |
-| Vuangonosh   |                           | N         |            2 | Nature           | hunting and gathering                              |
+| Deity        | Epithets                    | Alignment | Lucky Number | Domain(s)        | Portfolio                                          |
+|--------------+-----------------------------+-----------+--------------+------------------+----------------------------------------------------|
+| Agbin        | The Adjudicator             | LN        |            1 | Knowledge, Order | contracts, laws                                    |
+| Expiresh     |                             | LN        |           70 | Death            | death as part of the cycle of life, purging undead |
+| Khulbogaurr  |                             | CE        |           20 | Death, War       | conflict, aggression                               |
+| Qhetia       | (The) (Most) Merciful (One) | LG        |          100 | Life, Peace      | civilization, community, hearth, home              |
+| Stiggaahai   |                             | LE        |           60 | Order, War       | tyrannical order, war                              |
+| Thexingazyar | Old Sawbones                | NE        |          400 | War              | cruelty, oppression                                |
+| Vuangonosh   |                             | N         |            2 | Nature           | hunting and gathering                              |
