@@ -2,14 +2,14 @@ This is not a complete list!
 
 * Quick Reference
 
-| Deity        | Epithets                    | Alignment | Lucky Number | Domain(s)       | Portfolio                                          | Symbol                                                |
-|--------------+-----------------------------+-----------+--------------+-----------------+----------------------------------------------------+-------------------------------------------------------|
-| Agbin        | The Adjudicator             | LN        |            1 | Order           | contracts, laws                                    |                                                       |
-| Ara          | Keeper of Records           | NG        |            0 | Knowledge       | writing, accounting, history                       | zero quadrisected by horizontal and vertical lines    |
-| Expiresh     |                             | LN        |           70 | Death           | death as part of the cycle of life, purging undead | iron chain scale, balanced, pans made of skull halves |
-| Khulbogaurr  |                             | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
-| Qhetia       | (The) (Most) Merciful (One) | LG        |          100 | Life, Peace     | civilization, community, hearth, home              | fish across a feather                                 |
-| Stiggaahai   |                             | LE        |           60 | Order, War      | tyrannical order, war                              |                                                       |
-| Thexingazyar | Old Sawbones                | NE        |          400 | War             | cruelty, oppression                                |                                                       |
-| Vuangonosh   |                             | N         |            2 | Nature          | hunting and gathering                              |                                                       |
-| Zetton       | Earthen                     | NG        |            7 | Nature, Tempest | agriculture, harvest, the seasons                  | honeybee in a flower, grasshopper on its stem         |
+| Deity        | Epithets          | Alignment | Lucky Number | Domain(s)       | Portfolio                                          | Symbol                                                |
+|--------------+-------------------+-----------+--------------+-----------------+----------------------------------------------------+-------------------------------------------------------|
+| Agbin        | The Adjudicator   | LN        |            1 | Order           | contracts, laws                                    |                                                       |
+| Ara          | Keeper of Records | NG        |            0 | Knowledge       | writing, accounting, history                       | zero quadrisected by horizontal and vertical lines    |
+| Expiresh     |                   | LN        |           70 | Death           | death as part of the cycle of life, purging undead | iron chain scale, balanced, pans made of skull halves |
+| Khulbogaurr  |                   | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
+| Qhetia       | Merciful          | LG        |          100 | Life, Peace     | civilization, community, hearth, home              | fish across a feather                                 |
+| Stiggaahai   |                   | LE        |           60 | Order, War      | tyrannical order, war                              |                                                       |
+| Thexingazyar | Old Sawbones      | NE        |          400 | War             | cruelty, oppression                                |                                                       |
+| Vuangonosh   |                   | N         |            2 | Nature          | hunting and gathering                              |                                                       |
+| Zetton       | Earthen           | NG        |            7 | Nature, Tempest | agriculture, harvest, the seasons                  | honeybee in a flower, grasshopper on its stem         |
