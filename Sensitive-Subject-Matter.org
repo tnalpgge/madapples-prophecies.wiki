@@ -60,23 +60,25 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 
 ** All groups
 
-| Subject Matter                                | Approach                      |
-|-----------------------------------------------+-------------------------------|
-| rape                                          | :x:                           |
-| sexual assault                                | :x:                           |
-| violence against children                     | :x:                           |
-|-----------------------------------------------+-------------------------------|
-| PC-PC romance                                 | :dash: :handshake: :underage: |
-|-----------------------------------------------+-------------------------------|
-| LGBTQ+ characters                             | :heavy_check_mark:            |
-| disabilities                                  | :heavy_check_mark:            |
-| morally questionable behaviors                | :heavy_check_mark:            |
-| religion and/or spirituality                  | :heavy_check_mark:            |
-|-----------------------------------------------+-------------------------------|
-| brief deprivation of agency                   | :heavy_check_mark: :lock:     |
-| choices with possibly-unforeseen consequences | :heavy_check_mark: :lock:     |
-| making choices with imperfect information     | :heavy_check_mark: :lock:     |
-| other bad things happening to adults          | :heavy_check_mark: :lock:     |
+| Subject Matter                                | Approach                  |
+|-----------------------------------------------+---------------------------|
+| rape                                          | :x:                       |
+| sexual assault                                | :x:                       |
+| violence against children                     | :x:                       |
+| PC-PC romance                                 | :x:                       |
+| PC-NPC romance                                | :x:                       |
+|-----------------------------------------------+---------------------------|
+| NPC-NPC romance                               | :dash: :underage:         |
+|-----------------------------------------------+---------------------------|
+| LGBTQ+ characters                             | :heavy_check_mark:        |
+| disabilities                                  | :heavy_check_mark:        |
+| morally questionable behaviors                | :heavy_check_mark:        |
+| religion and/or spirituality                  | :heavy_check_mark:        |
+|-----------------------------------------------+---------------------------|
+| brief deprivation of agency                   | :heavy_check_mark: :lock: |
+| choices with possibly-unforeseen consequences | :heavy_check_mark: :lock: |
+| making choices with imperfect information     | :heavy_check_mark: :lock: |
+| other bad things happening to adults          | :heavy_check_mark: :lock: |
 
 ** Groups with children
 
@@ -92,10 +94,7 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 |----------------------------------------------+------------------------------------------|
 | bigotry                                      | :dash:                                   |
 | NPC-NPC bullying                             | :dash:                                   |
-|----------------------------------------------+------------------------------------------|
-| NPC-NPC romance                              | :dash: :underage:                        |
 | substance abuse                              | :dash: :underage:                        |
-| PC-NPC romance                               | :dash: :handshake: :underage:            |
 |----------------------------------------------+------------------------------------------|
 | alcohol use                                  | :heavy_check_mark: :underage: :thinking: |
 
@@ -110,7 +109,6 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | prolonged deprivation of agency              | :dash:                                     |
 | torture                                      | :dash:                                     |
 |----------------------------------------------+--------------------------------------------|
-| PC-NPC romance                               | :dash: :handshake: :underage:              |
 | consensual sex                               | :dash: :underage: :see_no_evil: :thinking: |
 |----------------------------------------------+--------------------------------------------|
 | NPC-NPC bullying                             | :heavy_check_mark:                         |
@@ -118,7 +116,6 @@ Consent is never assumed.  A person must grant consent clearly and explicitly, u
 | bigotry                                      | :heavy_check_mark:                         |
 | substance abuse                              | :heavy_check_mark:                         |
 |----------------------------------------------+--------------------------------------------|
-| NPC-NPC romance                              | :heavy_check_mark: :underage:              |
 | PC-PC bullying                               | :heavy_check_mark: :handshake:             |
 
 ** Other events, situations, or topics

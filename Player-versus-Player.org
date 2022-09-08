@@ -1,14 +1,21 @@
-Sometimes there may be a compelling story when two of the player characters in the party are at odds with each other over a prolonged period of time, and the disagreement escalates beyond words into deeds.
+In general, the DM does not want to deal with PvP (player versus player).  So don't engage in it.
 
-This does not cover minor things like disagreements over how to divide treasure or what leads or hooks to pursue that can be resolved in a few minutes.  This /does/ cover using sneaky, underhanded, dirty, or otherwise antagonistic means to enrich or empower your character at the expense of the other characters in the party.
+Most of this is reasonable human being stuff that falls under Rule Zero.
 
-Sometimes there may be a compelling story when two of the player characters are gaining or losing romantic interest in each other.  Perhaps the feelings are reciprocal, or perhaps they are not.  
+* Forbidden PvP (i.e. anything PvP)
 
-If you wish to be one of the main characters in such a narrative:
-- Players of all other involved characters must consent.
-- The DM must consent.
-- You must work with the other player(s) to sketch out that narrative.
-- You must establish parameters of what your characters may and may not do to each other.
-- You must leave room for the other players to engage their characters meaningfully in the narrative if they so choose.
+- Using sneaky, underhanded, dirty, or otherwise antagonistic means to enrich or empower your character at the expense of the other characters in the party
+- PC-PC combat
+- PC-PC romance
+- Anything that can dominate a session
+- Anything that excludes or prevents participation of other players
+- Anything not explicitly allowed elsewhere on this page
+- Anything that the DM says is forbidden  
 
-If the story line is romantic, then /some/ of it can happen on-camera, but it must not dominate sessions.  What does happen on-camera must stay within all other guidelines established for the group.
+* Not PvP
+
+- Disagreements over how to divide treasure
+- Disagreements over what leads or plot hooks to pursue
+- Anything that can be resolved by a brief discussion between characters
+- Anything that can be resolved by a brief discussion between players
+- Anything that the DM says isn't PvP
