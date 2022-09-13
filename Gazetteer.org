@@ -10,6 +10,8 @@ That's what the ancient tales say.  The modern leaders may not necessarily belie
 
 The [[Duchy of Raskot]] and the [[Vrothian Republic]] are more than just neighbors that share a border with each other.  Despite their bonds of trade and diplomacy, they are engaged in a protracted and subtle struggle for regional dominance.  Their respective capital cities, *Raskot* and *Milashur*, are not very far apart, and both nations allow people to move freely between them.
 
+
+
 | Aspect                       | Raskot                                                           | Milashur                                                                                |
 |------------------------------+------------------------------------------------------------------+-----------------------------------------------------------------------------------------|
 | geography                    | fertile coastal plain                                            | inland, foothills of significant mountains                                              |
@@ -31,6 +33,8 @@ The [[Duchy of Raskot]] and the [[Vrothian Republic]] are more than just neighbo
 | spiritual life               | worship dictated and promoted by monarch and advisers            | secular; tolerates worship that does not directly harm others                           |
 | intellectual life            | directed by nobility; primarily religious scholarship            | secular scholarship and research, with vigorous debate and oratory                      |
 
+The smaller Kingdom of Nashab borders both the Duchy of Raskot and the Vrothian Republic, friend to both but ally of neither.
+
 * Glossary
 
 - Beiro :: crow-folk (Kenku)
@@ -46,6 +50,10 @@ The [[Duchy of Raskot]] and the [[Vrothian Republic]] are more than just neighbo
 - Shakhan :: snake-folk or serpentfolk (Yuan-ti)
 - [[Veiz]] :: wolf-folk
 - [[Vodshi]] :: bear-folk
+
+* Map
+
+[[Tzeraah.png][Map of the region]]
 
 * Inspiration
 
