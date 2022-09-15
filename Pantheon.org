@@ -11,6 +11,7 @@ This is not a complete list!
 | Expiresh     |                   | LN        |           70 | Death           | death as part of the cycle of life, purging undead | iron chain scale, balanced, pans made of skull halves |
 | Gaozel       |                   | N         |            3 | Forge, Light    | fire, metal, mining, stone                         |                                                       |
 | Khulbogaurr  |                   | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
+| Naënta       |                   | LN        |           50 | Order           | civilization, justice                              |                                                       |
 | Otos         |                   | CN        |            6 | Trickery        | mystery, exploration, luck                         |                                                       |
 | Qhetia       | Merciful          | LG        |          100 | Life, Peace     | civilization, community, hearth, home              | fish across a feather                                 |
 | Shaidaa      |                   | N         |          300 | Nature          | natural cycles, the seasons                        |                                                       |
