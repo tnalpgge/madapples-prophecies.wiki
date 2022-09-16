@@ -87,7 +87,7 @@ The Counties of the Duchy bear the names of the noble families to which they are
 
 ** County of Camagás
 
-The southernmost portions of the Duchy's lands have been granted to the Count of Camagás to administer as he sees fit.
+The southeastern portions of the Duchy's lands have been granted to the Count of Camagás to administer as he sees fit.
 
 *** Barony of Vouniki
 
@@ -95,9 +95,7 @@ The easternmost portions of the County have been granted to the Baron Vouniki, w
 
 * Population Centers
 
-** City of Raskot
-
-The city of Raskot is a walled city surrounding a central keep.  Approximately 50,000 people live and work within the walls of the city.  Only about 1,000 of them are allowed to enter the central keep, where most of the functions of government are performed, and where many of the noble families of the area maintain additional residences.
+** [[City of Raskot]]
 
 ** Town of Abrén
 
