@@ -131,4 +131,41 @@ The palace has always been opulent.  The details of its decoration are left to t
 
 The lower-to-middle-class commerce district, just inside the southwestern walls, where nearly anything for daily living can be bought or sold.  Nominally patrolled by the City Watch, who often have more important things to do than discourage petty thievery (a term they define very broadly).  Crafters and artisans who can't afford to set up shop elsewhere often end up here.  At least there are plenty of customers!
 
+* Landmarks
+
+- Angoussy :: a massive wooden drawbridge where the Dromos Dytika crosses the River Ormur
+- Bourlès :: a stonework bridge where the Dromos Vorei crosses the River Ormur
+- City Hall :: center of city administration, on the east side of Platei Dimos
+- Dean's Library :: a library of texts favored by the current dean of Valacordia College, in the center of Damulem Square
+- Dromos Anatol :: a major road leading east
+- Dromos Dytika :: a major road leading west
+- Dromos Korafi :: a major road leading southeast
+- Dromos Ksehas :: a major road leading southwest
+- Dromos Lofos :: a major road leading northeast
+- Dromos Notos :: a major road leading south
+- Dromos Varaam :: a major road leading northwest
+- Dromos Vorei :: a major road leading north
+- Haklamah Park & Royal Garden :: public park, manicured garden, and arboretum, showcasing regional agriculture
+- Halls of Principle :: largest temple in the city, dedicated to Naënta, in Kedetz Orchard
+- Raash-Terek :: eastern gate of the city, flanked by regal statues
+- Reimosh Compound :: headquarters of the City Watch, on the north side of Platei Dimos
+- Royal Palace :: opulent residence of the Duke and Duchess of Raskot, within the Tinariv
+- Tinariv :: exclusive district for nobility within the city
+- Vitrollon :: a stonework bridge where the the Dromos Varaam crosses the River Ormur
+
+* Organizations
+
+- Centurion Oceanside Ltd. :: A trading and logistics company operating throughout the central and northern Duchy
+- City Watch :: Protectors of the city and enforcers of its laws
+- Crown's Watch :: Protectors of the nobles in general, and the crown in particular
+- Great Tazieu & Eastern Trading Company (GT&E) :: A trading and logistic company operating in the central Duchy, and along routes to foreign neighbors to the east
+- Valacordia College :: A prestigious scholarly institution
+  
+* People
+
+- His Grace Volusian Gregoras :: Duke of Raskot since 675 E.P., of House Palamas
+- Her Grace Valeria Psella :: Duchess of Raskot since 675 E.P., of House Palamas
+- Strymo Arkheanassa :: Mayor of the City of Raskot  
+- Cyrus Dabri :: Captain of the City Watch
+- Olavo Menezes :: Dean of Valacordia College
 
