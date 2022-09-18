@@ -4,6 +4,10 @@ The city is located within the Royal District, the largest contiguous (approxima
 
 Thanks to the breadth of the River Ormur and its proximity to the gulf, Raskot is a thriving port city.  Most boats that dock here have traveled along that river or through the various navigable canals; very few come from the gulf.  Plenty of trade arrives by overland routes as well, often assisted by a fleet of boats and barges dedicated to crossing or navigating rivers.
 
+* Map
+
+[[city_of_raskot.png][Map of the City of Raskot]]
+
 * Locations
 
 ** Afthonia
