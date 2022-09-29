@@ -18,6 +18,7 @@ This is not a complete list!
 | Stiggaahai   |                   | LE        |           60 | Order, War      | tyrannical order, war                              |                                                       |
 | Thexingazyar | Old Sawbones      | NE        |          400 | War             | cruelty, oppression                                |                                                       |
 | Vuangonosh   |                   | N         |            2 | Nature          | hunting and gathering                              |                                                       |
+| Yathanae     |                   | CE        |           10 | Trickery        | betrayal, intrigue, secrets, subterfuge            | half-silver spider                                    |
 | Zetton       | Earthen           | NG        |            7 | Nature, Tempest | agriculture, harvest, the seasons                  | honeybee in a flower, grasshopper on its stem         |
 | Zmeyana      |                   | N         |           90 | Life, Tempest   | oceans, storms, sea creatures                      | undulating sea serpent                                |
 
