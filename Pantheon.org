@@ -8,6 +8,7 @@ This is not a complete list!
 |--------------+-------------------+-----------+--------------+-----------------+----------------------------------------------------+-------------------------------------------------------|
 | Agbin        | The Adjudicator   | LN        |            1 | Order           | contracts, laws                                    |                                                       |
 | Ara          | Keeper of Records | NG        |            0 | Knowledge       | writing, accounting, history                       | zero quadrisected by horizontal and vertical lines    |
+| Danmis       |                   | CG        |            4 | Life, Light     | art, creativity, dreams, love                      |                                                       |
 | Expiresh     |                   | LN        |           70 | Grave           | death as part of the cycle of life, purging undead | iron chain scale, balanced, pans made of skull halves |
 | Gaozel       |                   | N         |            3 | Forge, Light    | fire, metal, mining, stone                         |                                                       |
 | Khulbogaurr  |                   | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
