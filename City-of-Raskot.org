@@ -162,7 +162,8 @@ The lower-to-middle-class commerce district, just inside the southwestern walls,
 - Centurion Oceanside Ltd. :: A trading and logistics company operating throughout the central and northern Duchy
 - City Watch :: Protectors of the city and enforcers of its laws
 - Crown's Watch :: Protectors of the nobles in general, and the crown in particular
-- Great Tazieu & Eastern Trading Company (GT&E) :: A import, export, trading, and logistics company operating in the central Duchy, and along routes to foreign neighbors to the east
+- Great Tazieu & Eastern Trading Company (GT&E) :: An import, export, trading, and logistics company operating in the central Duchy, and along routes to foreign neighbors to the east
+- Mazar Benerese & Company :: A trading and logistics company operating in the central and southern Duchy and the Gulf of Bazón
 - Valacordia College :: A prestigious scholarly institution
   
 * People
