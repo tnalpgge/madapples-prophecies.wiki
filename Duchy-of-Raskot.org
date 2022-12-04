@@ -18,26 +18,43 @@ Thanks to the humid climate, frequently changing weather, and frequent floods, R
 
 In its own affairs, the Duchy of Raskot is a hereditary monarchy with strict birth-order and family line rules governing succession.  (Though the ruling family has been known to change those rules if they belive it suits their aims.)  Traditionally the Duke or Duchess has a consort who is at most a trusted advisor, and at least an avenue to perpetuating the bloodline.  A ruler has shared power with their spouse in the past, but such an occurrence is mostly a historical exception that is discouraged.  The monarchy is meant to be absolute, and absolute monarchs do not willingly share power.
 
-| Rank             | Address                  |
-|------------------+--------------------------|
-| Duke / Duchess   | Your Grace               |
-| Count / Countess | Your Excellency          |
-| Baron / Baroness | Your Lordship / Ladyship |
+| Rank                        | Address                              |
+|-----------------------------+--------------------------------------|
+| Duke / Duchess / Ducal      | Your Grace                           |
+| Count / Countess / Palatine | Your Excellency                      |
+| Baron / Baroness / Magnate  | Your Lordship / Ladyship / Greatness |
 
 Many monarchies like to keep histories of prior rulers.  The royal historian of the current era believes this is the most true and correct record of the last few changes in power, but the royal historian is also careful to point out that the position receives considerable direction from the crown in terms of what to publish.
 
-| Years        | House   | Ruler(s)                                           |
-|--------------+---------+----------------------------------------------------|
-| 427-431 E.P. | Turel   | Duke Adalberto & Duchess Calista Pilar Branca      |
-| 431-474 E.P. | Turel   | Duke Nicodemo & Duchess Tania Tereza               |
-| 474-542 E.P. | Deniau  | Duke Gaël & Prince Consort Jean-Michel             |
-| 542-558 E.P. | Deniau  | Duchess Hélène                                     |
-| 558-574 E.P. | Deniau  | Duchess Lucrèce-Isabelle                           |
-| 574-598 E.P. | Vesnia  | Duchess Ateia & Duke Herius                        |
-| 598-620 E.P. | Vesnia  | Duchess Petellia & Prince Consort Julianus         |
-| 620-647 E.P. | Palamas | Duke Leo Saurakius & Prince Consort Beatus Zonaras |
-| 647-675 E.P. | Palamas | Duke Georgios Melodus                              |
-| 675-    E.P. | Palamas | Duke Volusian Gregoras & Duchess Valeria Psella    |
+| Years        | House      | Ruler(s)                                             |
+|--------------+------------+------------------------------------------------------|
+| 1-46 E.P.    | Gabarretta | Duke Porziano Sgarlata                               |
+| 46-83 E.P.   | Palamas    | Ducal Idas Kleo & Royal Consort Baukis Lotos         |
+| 83-102 E.P.  | Palamas    | Duke Ixion Thestios & Prince Consort Obelos Meleagor |
+| 102-133 E.P. | Turel      | Duke Naazmi                                          |
+| 133-165 E.P. | Zamorano   | Duchess Esmeralda Ramos Fonseca                      |
+| 165-191 E.P. | Zamorano   | Duchess Apolonia Vieira & Duke Ivo                   |
+| 191-248 E.P. | Zamorano   | Duchess Camila Almeida                               |
+| 248-285 E.P. | Zamorano   | Duchess Tania Tereza & Duke Nicodemo                 |
+| 285-307 E.P. | Zamorano   | Ducal Luisin                                         |
+| 307-350 E.P. | Zamorano   | Ducal Floren & Royal Consort Casi Freitas            |
+| 350-398 E.P. | Zamorano   | Duke Adalberto & Duchess Calista Pilar Branca        |
+| 398-427 E.P. | Gabarretta | Duke Gervasio                                        |
+| 427-431 E.P. | Turel      | Duke Asrat & Princess Consort Shirin                 |
+| 431-474 E.P. | Turel      | Duke Armoun & Princess Consort Farnaza               |
+| 474-542 E.P. | Deniau     | Duke Gaël & Prince Consort Jean-Michel               |
+| 542-558 E.P. | Deniau     | Duchess Hélène                                       |
+| 558-574 E.P. | Deniau     | Duchess Lucrèce-Isabelle                             |
+| 574-598 E.P. | Vesnia     | Duchess Ateia & Duke Herius                          |
+| 598-620 E.P. | Vesnia     | Duchess Petellia & Prince Consort Julianus           |
+| 620-656 E.P. | Idrissi    | Duke Zaren Saraga                                    |
+| 656-665 E.P. | Idrissi    | Ducal Ganni Rosselli                                 |
+| 665-713 E.P. | Idrissi    | Duchess Pina Biasini & Duke Zazu Desain              |
+| 713-740 E.P. | Idrissi    | Duke Xandru Stefanin                                 |
+| 740-779 E.P. | Palamas    | Duchess Hesperia Alisia & Royal Consort Baltas Euno  |
+| 779-806 E.P. | Palamas    | Duke Leo Saurakius & Prince Consort Beatus Zonaras   |
+| 806-834 E.P. | Palamas    | Duke Georgios Melodus                                |
+| 834-    E.P. | Palamas    | Duke Volusian Gregoras & Duchess Valeria Psella      |
 
 Below the nobility are some regional governors, who typically have offices in small cities or large towns.  Some governors recruit satraps who typically serve a handful of towns and their associated villages.  Requests from individuals rarely make it to the nobility unless going through all the appropriate levels of government first.  Of course knowing the right people and dropping some coin in the right places can make certain requests much more (or less) likely to be heard than others...
 
