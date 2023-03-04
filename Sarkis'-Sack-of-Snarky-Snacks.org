@@ -1,0 +1,5 @@
+/Wondrous item, common/
+
+While holding this sack in one hand, you may reach into it and produce a morsel of food of any flavor and texture you choose.  You may produce and consume up to one morsel per round as long as you can maintain concentration, up to 10 minutes.  The morsels of food are neither nourishing nor filling.
+
+A creature in a contentious situation who observes you consuming morsels from the sack while you avoid involvement in their situation is likely to behave in a less friendly manner towards you.
