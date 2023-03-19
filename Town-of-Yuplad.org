@@ -55,7 +55,7 @@ The public square in the approximate center of town.  Its north side is dominate
 
 *** Chapel of Naënta
 
-A long rectangular building with steep triangular roof topped with a steeple.  A few hundred worshippers can attend services here.  The interior is decorated to the specifications of the Duke and Duchess, with some refinements deemed acceptable by the Count, and a tweak or two from the Baron.
+A long rectangular building with steep triangular roof topped with a steeple.  A few hundred worshippers can attend services here.  The interior is decorated to the specifications of the duke and duchess, with some refinements deemed acceptable by the count, and a tweak or two from the baron.
 
 Frequent animal sacrifices fell out of fashion centuries ago, but every major holiday and feast day in the calendar is observed with a ritual slaughter.  Two days prior, the acolytes clean the altar physically; one day prior, the acolytes and the high priest cleanse the altar spiritually and ritually consecrate it.  The slaughtered beast is prepared by local chefs and distributed to as many interested townsfolk as possible.  Eating a bite is said to bring good luck, or at least ward off bad luck.
 
@@ -65,7 +65,7 @@ It is no accident that this two-story square building is so close to the [[#chap
 
 *** Town Hall
 
-A two-story square building with columns on the front façade, with its front doors opening on to the plaza, offering excellent views of the [[#chapel-of-naënta][Chapel of Naënta]] and the [[#fane-of-law][Fane of Law]].  Where the mayor and any persons they may see fit to assist them perform their official duties, and receive visits from dignitaries such as the Baron, the Count, or the Duke and Duchess (should they ever visit).  
+A two-story square building with columns on the front façade, with its front doors opening on to the plaza, offering excellent views of the [[#chapel-of-naënta][Chapel of Naënta]] and the [[#fane-of-law][Fane of Law]].  Where the mayor and any persons they may see fit to assist them perform their official duties, and receive visits from dignitaries such as the baron, the count, or the duke and duchess (should they ever visit).  
 
 ** Souk Larekas
 
@@ -75,7 +75,7 @@ The main trade district.  The more established and successful vendors have claim
 - Furs by Tinva :: Furred clothing fashioned from locally-hunted fauna.
 - Glimmering Erishti :: Precious stones and settings for precious bodies of precious people.
 - Hagira & Co. Fine Clothiers :: Exceptionally-tailored cloth for exceptional clientele.
-- Hargaf's Hunting Holidays :: Purveyors and arrangers of a luxury hunting experiences, for those who can afford them.
+- Hargaf's Hunting Holidays :: Purveyors and arrangers of luxury hunting experiences, for those who can afford them.
 - Khapan & Kharegat :: Fine metalwork for household use.
 - Menderes Provisions :: Charcuterie and other fine foodstuffs.
 - Raldanas Ltd. :: What is worn by the finest feet in town.
