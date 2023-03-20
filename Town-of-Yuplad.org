@@ -41,6 +41,7 @@ A mostly commercial and industrial district concentrated along the western road 
 - The Slag Heap :: A dumping ground where all manner of sub-par manufactured objects are laid to rest, and prayers to [[Pantheon][Gaozel]] are offered for better results next time.  Adjacent to the foundry.
 - Steel by Berekh :: Foundry and blacksmith on the northwestern edge of town.
 - Teshek's True Aim :: Bowyer and fletcher.
+- Wings over Kopadia :: The [[Sisters of Danmis]] maintain a barracks about a mile northwest of town, housing about a dozen of [[Pantheon][Danmis']] more zealous followers.
 - Vatzak's Haunch and Cleaver :: Busiest butcher in town.
 
 ** Nashon Estate
@@ -80,6 +81,7 @@ The main trade district.  The more established and successful vendors have claim
 - Menderes Provisions :: Charcuterie and other fine foodstuffs.
 - Raldanas Ltd. :: What is worn by the finest feet in town.
 - Roa's Resplendence :: High-quality and custom-made leather goods and garments.
+- Sanctuary of Danmis :: A place for worship of [[Pantheon][Danmis]], a space for pursuit and appreciation of the literary arts, on the northwestern fringes of the souk.  
 - The Shouting Maiden :: An unusually-named tavern known for its quiet atmosphere.
 - Shu-Turul Forge :: Blacksmith and armorer offering only the best for personal defense.
 - The Tower of Vo :: Sellers of magical trinkets and charms.
@@ -91,6 +93,7 @@ The residential sprawl on the southwest side of town.  Its name honors the herdi
 
 - The Duchess' Honor :: Large working-class inn and tavern near the southwest edge of town.
 - The Goat Rampant :: Large working-class inn and tavern, relatively close to the center of town.
+- Stranger's Refuge :: The [[Sisters of Danmis]] operate this shelter for those who have been cast out from society for being too different.
 - The Timeless Lantern :: Large middle-class inn and tavern on the western edge of town.
 - Trapper's Hall :: Local hunters and trappers meet here to discuss matters important to their vocation.
 
