@@ -13,6 +13,7 @@ This is not a complete list!
 | Gaozel       |                                                 | N         |            3 | Forge, Light    | fire, metal, mining, stone                         |                                                       |
 | Khulbogaurr  |                                                 | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
 | Luhrahsu     |                                                 | NE        |           30 | Knowledge       | envy, hatred, lies, loss, pain                     | cupped hands holding ashes                            |
+| Mahrith      |                                                 | CN        |           40 | Nature, Peace   | pleasure, novelty, celebration                     | red orchid                                            |
 | Naënta       |                                                 | LN        |           50 | Order           | civilization, justice                              |                                                       |
 | Otos         |                                                 | CN        |            6 | Trickery        | mystery, exploration, luck                         |                                                       |
 | Qhetia       | Merciful                                        | LG        |          100 | Life, Peace     | civilization, community, hearth, home              | fish across a feather                                 |
@@ -26,9 +27,10 @@ This is not a complete list!
 
 ** Lesser Deities, Aspects, and/or Demigods
 
-| Name   | Epithets | Alignment | Lucky Number | Domain(s) | Portfolio             | Symbol                              |
-|--------+----------+-----------+--------------+-----------+-----------------------+-------------------------------------|
-| Uvlin  |          | CE        |            6 | Trickery  | greed, misfortune     | knife piercing sack that carries it |
-| Vukais |          | CG        |            6 | Trickery  | exploration, gambling | gleaming cut gem, cracked           |
-| Wysdur |          | CN        |            6 | Trickery  | consequences, wisdom  | hooded lantern, lit and half-closed |
+| Name   | Epithets | Alignment | Lucky Number | Domain(s) | Portfolio              | Symbol                              |
+|--------+----------+-----------+--------------+-----------+------------------------+-------------------------------------|
+| Uvlin  |          | CE        |            6 | Trickery  | greed, misfortune      | knife piercing sack that carries it |
+| Vukais |          | CG        |            6 | Trickery  | exploration, gambling  | gleaming cut gem, cracked           |
+| Wysdur |          | CN        |            6 | Trickery  | consequences, wisdom   | hooded lantern, lit and half-closed |
+| Marram | Raucous  | CN        |           40 | Nature    | debauchery, indulgence | pomegranate dripping with juice     |
 
