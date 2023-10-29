@@ -20,6 +20,7 @@ The eastern residential sprawl extending nearly the entire north-south length of
 
 - The Bronze Boot :: Large working-class inn and tavern in the southeast portion of town.
 - Earthenshrine :: Devotees of [[Pantheon][Zetton]], deity of agriculture, harvest, and the seasons, offer prayers at this shrine inside a farmhouse on the northeast edge of town.
+- The False Gremlin :: Oddities and knick-knacks of interest to academics, occultists, and anyone who wants to look beyond the mundane world.
 - The Flowering Earth :: Small middle-class inn and tavern in the northern portion of town.
 - Hearth of the Foothills :: Four Keepers tend the hearth that honors [[Pantheon][Qhetia]] here.  Next door is a soup kitchen and shelter for the less fortunate.
 - The Stoat and Stag :: Large working-class inn and tavern on the east edge of town.
@@ -73,8 +74,10 @@ A two-story square building with columns on the front façade, with its front do
 The main trade district.  The more established and successful vendors have claimed their spots between [[#gerapoli][Gerapoli]] on the west and [[#plaza-petrouvala][Plaza Petrouvala]] on the east.   Less established and less successful folk must make do with storefronts in the northwestern part of town.
 
 - Apothecary Parthenea :: Uncommon and occasionally magical comestibles, ingestibles, and cosmetics.
+- Feathermore Depot :: Respecting the animal by using any part in objects of art.
 - Furs by Tinva :: Furred clothing fashioned from locally-hunted fauna.
 - Glimmering Erishti :: Precious stones and settings for precious bodies of precious people.
+- Golden Shoulders :: Financial partner for many of the most successful businesses in town.
 - Hagira & Co. Fine Clothiers :: Exceptionally-tailored cloth for exceptional clientele.
 - Hargaf's Hunting Holidays :: Purveyors and arrangers of luxury hunting experiences, for those who can afford them.
 - Khapan & Kharegat :: Fine metalwork for household use.
@@ -91,6 +94,7 @@ The main trade district.  The more established and successful vendors have claim
 
 The residential sprawl on the southwest side of town.  Its name honors the herding and ranching history of the area.
 
+- Blazing Trails :: Uncommon armor and armaments, for those who want to do more than merely survive their next combat.
 - The Duchess' Honor :: Large working-class inn and tavern near the southwest edge of town.
 - The Goat Rampant :: Large working-class inn and tavern, relatively close to the center of town.
 - Stranger's Refuge :: The [[Sisters of Danmis]] operate this shelter for those who have been cast out from society for being too different.
