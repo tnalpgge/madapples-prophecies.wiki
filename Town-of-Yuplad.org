@@ -18,11 +18,12 @@ A small park and green space near the center of town, ringed by trees.  While no
 
 The eastern residential sprawl extending nearly the entire north-south length of town.  If it is east of the main road through town, and not considered to be part of another district, it's generally considered part of Cabbagewell.
 
+- Arch Burrow :: A soup kitchen and shelter for the less fortunate, adjacent to the Hearth of the Foothills.  Dragonborn manager /Kinuzoth Bhaegnish/ oversees day-to-day operations.
 - The Bronze Boot :: Large working-class inn and tavern in the southeast portion of town.
 - Earthenshrine :: Devotees of [[Pantheon][Zetton]], deity of agriculture, harvest, and the seasons, offer prayers at this shrine inside a farmhouse on the northeast edge of town.
-- The False Gremlin :: Oddities and knick-knacks of interest to academics, occultists, and anyone who wants to look beyond the mundane world.
+- The False Gremlin :: Oddities and knick-knacks of interest to academics, occultists, and anyone who wants to look beyond the mundane world.  Shakhan (serpentfolk) shopkeeper /Moktliaszestie/ tries to accommodate the peculiarities of current and prospective customers.
 - The Flowering Earth :: Small middle-class inn and tavern in the northern portion of town.
-- Hearth of the Foothills :: Four Keepers tend the hearth that honors [[Pantheon][Qhetia]] here.  Next door is a soup kitchen and shelter for the less fortunate.
+- Hearth of the Foothills :: Four Keepers tend the hearth that honors [[Pantheon][Qhetia]] here.
 - The Stoat and Stag :: Large working-class inn and tavern on the east edge of town.
 
 ** Gerapoli
@@ -32,7 +33,7 @@ A mostly commercial and industrial district concentrated along the western road 
 - Below Cherb's Knees :: Shoemaker, cobbler, and occasional troubleshooter of feet and ankles.
 - Cooperative Vault :: The businesses who can afford to keep their assets there have joined forces to establish a facility for keeping those assets and items safe.
 - Leather by Dig's Awl :: Leatherworker selling basic goods and armor.
-- Hvarp's Pelts :: Vendor of pelts, furs, and skins.
+- Hvarp's Pelts :: Vendor of pelts, furs, and skins.  Hirsute human shopkeeper /Hvarp Birning/ hails from colder climates.
 - The Moping Squirrel :: Raucous dive bar, typically lively in the evenings, with rooms of dubious quality for very short-term use.
 - Oak and Saber :: Large inn and tavern for the monied but not titled.
 - Quill of the Binding Word :: A small carved stone relief, depiciting a scroll, quill, and inkwell, sits on a plinth adjacent to the Cooperative Vault.  This shrine to [[Pantheon][Agbin]] has a slot in the plinth to accept donations of coins.
@@ -73,8 +74,8 @@ A two-story square building with columns on the front façade, with its front do
 
 The main trade district.  The more established and successful vendors have claimed their spots between [[#gerapoli][Gerapoli]] on the west and [[#plaza-petrouvala][Plaza Petrouvala]] on the east.   Less established and less successful folk must make do with storefronts in the northwestern part of town.
 
-- Apothecary Parthenea :: Uncommon and occasionally magical comestibles, ingestibles, and cosmetics.
-- Feathermore Depot :: Respecting the animal by using any part in objects of art.
+- Apothecary Parthenea :: Uncommon and occasionally magical comestibles, ingestibles, and cosmetics.  Half-elven shopkeeper /Byington Starflower/ keeps the incense burning.
+- Feathermore Depot :: Respecting the animal by using any part in objects of art.  Human proprietor /Fernan Banegas/ is always on the lookout for inspiring materials.
 - Furs by Tinva :: Furred clothing fashioned from locally-hunted fauna.
 - Glimmering Erishti :: Precious stones and settings for precious bodies of precious people.
 - Golden Shoulders :: Financial partner for many of the most successful businesses in town.
@@ -84,7 +85,7 @@ The main trade district.  The more established and successful vendors have claim
 - Menderes Provisions :: Charcuterie and other fine foodstuffs.
 - Raldanas Ltd. :: What is worn by the finest feet in town.
 - Roa's Resplendence :: High-quality and custom-made leather goods and garments.
-- Sanctuary of Danmis :: A place for worship of [[Pantheon][Danmis]], a space for pursuit and appreciation of the literary arts, on the northwestern fringes of the souk.  
+- Sanctuary of Danmis :: A place for worship of [[Pantheon][Danmis]], a space for pursuit and appreciation of the literary arts, on the northwestern fringes of the souk.  Halfling playwright /Amaranth "Mary" Galbassi/ puts quill to parchment here.
 - The Shouting Maiden :: An unusually-named tavern known for its quiet atmosphere.
 - Shu-Turul Forge :: Blacksmith and armorer offering only the best for personal defense.
 - The Tower of Vo :: Sellers of magical trinkets and charms.
@@ -97,7 +98,7 @@ The residential sprawl on the southwest side of town.  Its name honors the herdi
 - Blazing Trails :: Uncommon armor and armaments, for those who want to do more than merely survive their next combat.
 - The Duchess' Honor :: Large working-class inn and tavern near the southwest edge of town.
 - The Goat Rampant :: Large working-class inn and tavern, relatively close to the center of town.
-- Stranger's Refuge :: The [[Sisters of Danmis]] operate this shelter for those who have been cast out from society for being too different.
+- Stranger's Refuge :: The [[Sisters of Danmis]] operate this shelter for those who have been cast out from society for being too different.  Shorvka (ratfolk) manager /Cane Buell Teague/ navigates the self-described freaks and weirdos.
 - The Timeless Lantern :: Large middle-class inn and tavern on the western edge of town.
 - Trapper's Hall :: Local hunters and trappers meet here to discuss matters important to their vocation.
 
