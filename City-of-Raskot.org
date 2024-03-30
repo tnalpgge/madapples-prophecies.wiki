@@ -40,6 +40,14 @@ The arboretum and garden contain as many varieties of the Duchy's celebrated agr
 
 When a city dweller refers to "the Orchard," they are most likely discussing this  are of the city, just outside the northeast gate of the Tinariv and almost in the exact center of the walled city.  A larger rectangular plaza on the south is ringed by 50 evenly-spaced palm trees, surrounding a statue of the current Duke Volusian Gregoras.  A smaller rectangular plaza on the north is ringed by 50 evenly-spaced palmetto trees surrounding a statue of the current Duchess Valeria Psella.  Between them is the imposing columned edifice of the Halls of Principle, the largest house of worship in the city.  It is a temple to Naënta, a deity of civilization and justice, who is the favored deity of the current rulers.  The footprint of the temple is roughly rectangular, its longer side three times its shorter, save for an outdoor plaza carved out of the middle of the north side.
 
+** Khosrow Piers
+
+For many years ocean-going vessels that cannot navigate up the river have docked here for easy access to the capital city.  Many a beast-drawn cart has worn ruts upon the one-league journey that joins the Dromos Dytika a stone's throw from the oft-malfunctioning drawbridge at Angoussy.  While physically separate from the city, it is within the Royal District and administered as if it were the city.  Many people work here, but few live here.
+
+*** Ardavan Yard
+
+The northern part of the area is home to much ship repair and a little bit of ship building.  The Raskotian navy actively use the area for their vessels and personnel, sharing space for ship maintenance with civilian concerns.  Most civilians and are refused entry to areas meant exclusively for the naval personnel.
+
 ** Lordswharf
 
 This area on the banks of the broad River Ormur, northwest of the city walls, sees quite a lot of trade move through it.  Trading, shipping, and export/import guilds make their homes here and employ many of the workers.
@@ -73,7 +81,7 @@ Below the Vitrollon on the south bank of the river is a neighborhood of docks, s
 
 The various companies and guilds of greater Lordswharf have established the a chamber of commerce and a court of arbitration here.   Any business in or near the city that can pay the nominal monthly fee to remain in good standing may call themselves a member and may avail themselves of the organization's services.
 
-The Dromos Dytika exits the west wall of the city and forms the rough southwestern boundary of this neighborhood.  Eventually it crosses the River Ormur at the Angoussy, a massive wooden drawbridge operated by a sophisticated system of gears, pulleys, and chains, powered by teams of oxen.
+The Dromos Dytika exits the west wall of the city and forms the rough southwestern boundary of this neighborhood.  Eventually it crosses the River Ormur at the Angoussy, a massive wooden drawbridge operated by a sophisticated system of gears, pulleys, and chains, powered by teams of oxen.  Arguably the drawbridge spends more time broken than operational; some day they hope to use it to allow more ships to move between river and ocean.
 
 *** Twin Bridges 
 
@@ -168,9 +176,11 @@ The lower-to-middle-class commerce district, just inside the southwestern walls,
   
 * People
 
-- His Grace Volusian Gregoras :: Duke of Raskot since 675 E.P., of House Palamas
-- Her Grace Valeria Psella :: Duchess of Raskot since 675 E.P., of House Palamas
-- Strymo Arkheanassa :: Mayor of the City of Raskot  
+- His Grace Volusian Gregoras :: Duke of Raskot since 834 E.P., of House Palamas
+- Her Grace Valeria Psella :: Duchess of Raskot since 834 E.P., of House Palamas
+- Strymo Arkheanassa :: Mayor of the City of Raskot
 - Cyrus Dabri :: Captain of the City Watch
 - Olavo Menezes :: Dean of Valacordia College
+- The Most Reverend Diomedes Solon :: Archbishop of Naënta at the Halls of Principle
+- Samirah Kehyani :: Harbor Master at Khosrow Piers
 
