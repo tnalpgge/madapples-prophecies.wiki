@@ -42,7 +42,9 @@ When a city dweller refers to "the Orchard," they are most likely discussing thi
 
 ** Khosrow Piers
 
-For many years ocean-going vessels that cannot navigate up the river have docked here for easy access to the capital city.  Many a beast-drawn cart has worn ruts upon the one-league journey that joins the Dromos Dytika, a stone's throw from the oft-malfunctioning drawbridge at Angoussy.  While physically separate from the city, it is within the Royal District and administered as if it were the city.  Many people work here, but few live here.
+For many years ocean-going vessels that cannot navigate up the river have docked here for easy access to the capital city.  Many a beast-drawn cart has worn ruts upon the one-league journey that joins the Dromos Dytika, a stone's throw from the oft-malfunctioning drawbridge at Angoussy.  Many people who haul goods back and forth between the piers and the city are willing to take a few silver sultans in exchange for a seat on their wagon and a quicker trip.
+
+While physically separate from the city, it is within the Royal District and administered as if it were the city.  Many people work here, but few live here.
 
 One of the pilings at the end of the southernmost pier has been carved so that it appears to have a sea serpent coiling around it.  Small offerings are often left at this shrine to the sea goddess Zmeyana, in the hopes that she might bless the petitioner...or perhaps curse a rival.
 
@@ -169,11 +171,11 @@ The lower-to-middle-class commerce district, just inside the southwestern walls,
 
 * Organizations
 
-- Centurion Oceanside Ltd. :: A trading and logistics company operating throughout the central and northern Duchy
+- Centurion Oceanside Ltd. (C.O.) :: A trading and logistics company operating throughout the central and northern Duchy
 - City Watch :: Protectors of the city and enforcers of its laws
 - Crown's Watch :: Protectors of the nobles in general, and the crown in particular
 - Great Tazieu & Eastern Trading Company (GT&E) :: An import, export, trading, and logistics company operating in the central Duchy, and along routes to foreign neighbors to the east
-- Mazar Benerese & Company :: A trading and logistics company operating in the central and southern Duchy and the Gulf of Bazón
+- Mazar Benerese & Company (MB&Co.) :: A trading and logistics company operating in the central and southern Duchy and the Gulf of Bazón
 - Valacordia College :: A prestigious scholarly institution
   
 * People
@@ -185,4 +187,4 @@ The lower-to-middle-class commerce district, just inside the southwestern walls,
 - Olavo Menezes :: Dean of Valacordia College
 - The Most Reverend Diomedes Solon :: Archbishop of Naënta at the Halls of Principle
 - Samirah Kehyani :: Harbor Master at Khosrow Piers
-
+- Bakhtiar Deek :: Deputy Harbor Master at Lordswharf and Dalazar
