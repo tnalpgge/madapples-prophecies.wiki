@@ -106,6 +106,10 @@ The Counties of the Duchy bear the names of the noble families to which they are
 
 The southeastern portions of the Duchy's lands have been granted to the Count of Camagás to administer as he sees fit.
 
+*** Barony of Gianides
+
+On the western border of the county, with its northwestern corner on the Gulf of Bazón.
+
 *** Barony of Vouniki
 
 The easternmost portions of the County have been granted to the Baron Vouniki, who resides at Kalevouniki.  The estate is less than a league from a critical crossroads.  From there one can travel north to the other counties, and east or west to the two largest towns in the barony.
@@ -117,6 +121,8 @@ The easternmost portions of the County have been granted to the Baron Vouniki, w
 ** Town of Abrén
 
 This town of almost 2,000 people on the northern bank of the River Tazieu is the second-largest population center within the Barony of Vouniki.
+
+** [[Town of Saladri]]
 
 ** [[Town of Yuplad]]
 
