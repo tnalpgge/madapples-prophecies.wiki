@@ -1,0 +1,49 @@
+This town of nearly 4000 is the largest in the Barony of Gianides, in the western portion of the County of Camagás in the [[Duchy of Raskot]].  Saladri lies on the shore of the southeast corner of the Gulf of Bazón.  While the Barony of Gianides does not claim very much shoreline, it is quite keen to ensure that what little it has is reasonably prosperous and well-defended.
+
+If one leaves the town to the southeast, Dromos Thalassa gradually curves to pursue a more easterly course, and eventually splits to go towards the baron's official residence at Gativa, some ways inland, or towards the Barony of Sanhueza where the count lives.  It is often easier to reach the Barony of Tassoglou via land by going through Sanhueza first; the coastal roads north out of Saladri are poorly maintained and traverse some challenging terrain.  Those who wish to reach the central and northern counties of the Duchy also go through Sanhueza.  The road to the southwest, Dromos Falaina, is the main route towards the County of Palamas and its nearby baronies of Adrastos and Kynthia, gateway to the rest of the southern counties. The road to the south, Dromos Kelyfos, stays within the county, eventually reaching the barony of Anastel.
+
+Saladri has never been the largest port town, but it is a lively port town that doesn't know how to be much else.  A fair amount of high-value trade has been diverted away towards the capital [[City of Raskot]], but other activities that required less supervision -- or wanted to escape supervision altogether -- moved in.  There are some people and organizations who do less-than-lawful things while they are away from the town, but they usually make the effort to appear legitimate and upstanding when within its walls.  There aren't a huge number of docks, but there always seems to be one or two ships moving in or out on any given day.  Of course people who pilot smaller vessels also find ways to make a few golden raja here or there.  If there are rumors about sailors do when they are ashore, likely there is a sailor confirming them at any time of day or night near the docks.
+
+Predictably for a town on the coast, shipping and trade form a major portion of Saladri's identity, but other industries have built themselves some renown as well.  A town must feed itself and the surrounding areas, and Saladrian fishermen daily gather some of the ocean's bounty to keep their town's bellies full.  Crabbers work along the shores to the west of town, and a few oyster farms operate to the north.  All manner of green produce is grown nearby; the strawberries and artichokes have earned some renown in neighboring baronies as well.  Marine motifs and materials appear frequently in local arts and crafts.  With the minerals found in the cliffs further to the north, local builders have engineered composite materials that can be poured or cast into a variety of shapes which they retain after a period of curing and hardening.  While there are no significant forests or lumber operations close to the town, enough trade goes through that there always seems to be enough wood and fabric to mend a ship, a shack, or a shirt.
+* Map
+[[town-of-saladri.png][Map of the Town of Saladri]]
+* Locations
+** Agora Zenobia
+This lively market district inside the walls in the northern part of town sells all the day-to-day things a person might need, and also provides a few ways to engage in discretionary spending.  A fair number of the people who work here also live in this area.
+** The Drift
+A shanty town sprawling from the south to the southwest.  Many people who cannot afford or otherwise do not wish to live within the town's walls live here.  A few businesses, legitimate and otherwise, are scattered about.  The town guard would not visit except for the encouragement of the mayor and the captain.  Predictably, conditions are not always perfectly safe or sanitary here.  People who have gone missing, by their own power or otherwise, are often called "adrift," and they may be hiding out here if they have not met sticky ends.
+** Kaskas
+Outside the eastern wall of the town is a collection of businesses that mostly cater to travelers and traders.  Many of the businesses are in the a hospitality sector; some businesses actually push paper or goods too.
+** Mayavel
+Inside the eastern wall of the town is a large residential district that serves as home to some laborers and virtually all of the artisans and businessmen.  Some artistic, academic, and cultural institutions make their homes closer to the center of town.
+- Academy of Textile Arts and Sciences ::
+** Northfins
+On those occasions where you can't find what you want to buy inside the walls, you can probably find it in this mixed residential and market district outside the northern wall.  Many of the small family fishermen dock their boats along the shore near here.
+** Philippis Marina
+Home to the only ocean port in the Barony of Gianides, the marina also boasts the usual collection of docks, shipping and trading businesses, and whatever other services that the nautical goings-on might require.  The baron's regulators and revenuers also make their offices here.
+** Princess Green
+Horticulture has been a passion of the last few barons of Gianides.  The current baron and his consort provide considerable direction for the manicured flower gardens that are open to well-behaved members of the public.  Sometimes the nobles even visit to look upon the displays themselves.
+** Saltmarket
+An industrial and commercial district inside the western wall of town.  Businesses who deal with other businesses make their homes here, as do the more powerful and influential trade guilds.  Larger items and larger quantities of smaller items are auctioned at several establishments within the area.
+** Serot Square
+The public square in the center of town features the largest temple to Naënta anywhere in the Barony of Gianides, as well as some spaces for public gatherings and performances.  Tasteful works of art are displayed to the public, alongside memorials and monuments to a particularly disastrous season of storms and the public unrest that followed.
+- Gulf Church ::
+** Shellcrack
+Just outside the western wall of town sits an industrial and manufacturing district that builds a few boats and works to repair and maintain the ships that come to call.  The larger fishing and commercial boats dock near here.
+** Sovereign Hall
+This walled district in the center of town holds the town hall, the guard station, a few other government buildings, and the residence for the mayor and their family.  There is also a luxury apartment for the baron, should he choose to visit, but the current baron prefers to retire to a location outside the town walls.
+- Town Hall ::
+- Guard Station ::
+** Spinegarden
+This collection of small farms and large gardens to the south of town serves as the baron's residence when he is in the area.  The current baron has challenged his staff to make the place self-supporting in regards to food grown, while still maintaining a stately, attractive, and peaceful landscape for the enjoyment of the nobility.
+* Organizations
+- Boatwright's Guild ::
+- Longshoremen's Union ::
+- Fisherman's Society for Mutual Aid ::
+- Association of Teamsters ::
+* People
+- His Lordship Jayme Tavoulara :: Baron of Gianides since 834 E.P.
+- Elias Murcia :: Baron's long-term consort, often seen in public with him.
+- Mayor Helena Vatatze :: Appointed by Baron Jayme Tavoulara in 840 E.P.
+- Captain Romolo Albirio :: Captain of the Town Guard.
+- Reverend Renata Symphorian :: Bishop of Naënta at the Gulf Church.
