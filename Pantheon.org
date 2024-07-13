@@ -4,26 +4,26 @@ This is not a complete list!
 
 ** Greater Deities
 
-| Name         | Epithets                                        | Alignment | Lucky Number | Domain(s)       | Portfolio                                          | Symbol                                                |
-|--------------+-------------------------------------------------+-----------+--------------+-----------------+----------------------------------------------------+-------------------------------------------------------|
-| Agbin        | The Adjudicator                                 | LN        |            1 | Order           | contracts, laws                                    |                                                       |
-| Ara          | Keeper of Records                               | NG        |            0 | Knowledge       | writing, accounting, history                       | zero quadrisected by horizontal and vertical lines    |
-| Danmis       | Golden, Inspiring, Lady of Light, Queen of Love | CG        |            4 | Life, Light     | art, creativity, dreams, love                      | golden flame                                          |
-| Expiresh     |                                                 | LN        |           70 | Grave           | death as part of the cycle of life, purging undead | iron chain scale, balanced, pans made of skull halves |
-| Gaozel       |                                                 | N         |            3 | Forge, Light    | fire, metal, mining, stone                         |                                                       |
-| Khulbogaurr  |                                                 | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
-| Luhrahsu     |                                                 | NE        |           30 | Knowledge       | envy, hatred, lies, loss, pain                     | cupped hands holding ashes                            |
-| Mahrith      |                                                 | CN        |           40 | Nature, Peace   | pleasure, novelty, celebration                     | red orchid                                            |
-| Naënta       |                                                 | LN        |           50 | Order           | civilization, justice                              |                                                       |
-| Otos         |                                                 | CN        |            6 | Trickery        | mystery, exploration, luck                         |                                                       |
-| Qhetia       | Merciful                                        | LG        |          100 | Life, Peace     | civilization, community, hearth, home              | fish across a feather                                 |
-| Shaidaa      |                                                 | N         |          300 | Nature          | natural cycles, the seasons                        |                                                       |
-| Stiggaahai   |                                                 | LE        |           60 | Order, War      | tyrannical order, war                              |                                                       |
-| Thexingazyar | Old Sawbones                                    | NE        |          400 | War             | cruelty, oppression                                |                                                       |
-| Vuangonosh   |                                                 | N         |            2 | Nature          | hunting and gathering                              |                                                       |
-| Yathanae     |                                                 | CE        |           10 | Trickery        | betrayal, intrigue, secrets, subterfuge            | half-silver spider                                    |
-| Zetton       | Earthen                                         | NG        |            7 | Nature, Tempest | agriculture, harvest, the seasons                  | honeybee in a flower, grasshopper on its stem         |
-| Zmeyana      |                                                 | N         |           90 | Life, Tempest   | oceans, storms, sea creatures                      | sea serpent encircling cresting waves                 |
+| Name         | Epithets                                           | Alignment | Lucky Number | Domain(s)       | Portfolio                                          | Symbol                                                |
+|--------------+----------------------------------------------------+-----------+--------------+-----------------+----------------------------------------------------+-------------------------------------------------------|
+| Agbin        | The Adjudicator                                    | LN        |            1 | Order           | contracts, laws                                    |                                                       |
+| Ara          | Keeper of Records                                  | NG        |            0 | Knowledge       | writing, accounting, history                       | zero quadrisected by horizontal and vertical lines    |
+| Danmis       | Golden, Inspiring, Lady of Light, Queen of Love    | CG        |            4 | Life, Light     | art, creativity, dreams, love                      | golden flame                                          |
+| Expiresh     |                                                    | LN        |           70 | Grave           | death as part of the cycle of life, purging undead | iron chain scale, balanced, pans made of skull halves |
+| Gaozel       |                                                    | N         |            3 | Forge, Light    | fire, metal, mining, stone                         |                                                       |
+| Khulbogaurr  |                                                    | CE        |           20 | Death, War      | conflict, aggression                               |                                                       |
+| Luhrahsu     |                                                    | NE        |           30 | Knowledge       | envy, hatred, lies, loss, pain                     | cupped hands holding ashes                            |
+| Mahrith      |                                                    | CN        |           40 | Nature, Peace   | pleasure, novelty, celebration                     | red orchid                                            |
+| Naënta       |                                                    | LN        |           50 | Order           | civilization, justice                              |                                                       |
+| Otos         |                                                    | CN        |            6 | Trickery        | mystery, exploration, luck                         |                                                       |
+| Qhetia       | Merciful                                           | LG        |          100 | Life, Peace     | civilization, community, hearth, home              | fish across a feather                                 |
+| Shaidaa      |                                                    | N         |          300 | Nature          | natural cycles, the seasons                        |                                                       |
+| Stiggaahai   |                                                    | LE        |           60 | Order, War      | tyrannical order, war                              |                                                       |
+| Thexingazyar | Old Sawbones                                       | NE        |          400 | War             | cruelty, oppression                                |                                                       |
+| Vuangonosh   |                                                    | N         |            2 | Nature          | hunting and gathering                              |                                                       |
+| Yathanae     |                                                    | CE        |           10 | Trickery        | betrayal, intrigue, secrets, subterfuge            | half-silver spider                                    |
+| Zetton       | Earthen                                            | NG        |            7 | Nature, Tempest | agriculture, harvest, the seasons                  | honeybee in a flower, grasshopper on its stem         |
+| Zmeyana      | Lady of the Waves, Undulating, Serene and Terrible | N         |           90 | Life, Tempest   | oceans, storms, sea creatures                      | sea serpent encircling cresting waves                 |
 
 ** Lesser Deities, Aspects, and/or Demigods
 
