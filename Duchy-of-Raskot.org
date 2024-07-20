@@ -114,9 +114,27 @@ On the western border of the county, with its northwestern corner on the Gulf of
 
 The easternmost portions of the County have been granted to the Baron Vouniki, who resides at Kalevouniki.  The estate is less than a league from a critical crossroads.  From there one can travel north to the other counties, and east or west to the two largest towns in the barony.
 
+** County of Idrissi
+
+A more arid county in the southwest of the duchy, with ports on both the Gulf of Bazón and the Bay of Tredica.
+
+*** Barony of Cascun
+
+On the northern edge of the county, and the southern coast of the Gulf of Bazón.
+
+** County of Turel
+
+The heart of the duchy, both physically and economically, on the eastern shores of the Gulf of Bazón.  Covers the towns and villages that built their prosperity upon farming that fertile land.
+
+*** The Royal District
+
+Technically not part of the county but surrounded on three sides by it.  Contains the capital city, perched upon the delta of the biggest river system in the southwest of the continent.
+
 * Population Centers
 
 ** [[City of Raskot]]
+
+** [[City of Parteca]]
 
 ** Town of Abrén
 
