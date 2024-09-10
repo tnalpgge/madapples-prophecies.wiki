@@ -89,7 +89,7 @@ The main trade district.  The more established and successful vendors have claim
 - The Shouting Maiden :: An unusually-named tavern known for its quiet atmosphere.
 - Shu-Turul Forge :: Blacksmith and armorer offering only the best for personal defense.  Gnome shopkeeper *Zynjil Scebnag* sells armor by centaur armorsmith *Rhodinna Plumrock* and weapons by half-orc weaponsmith *Gors Eshmun.*
 - The Tower of Vo :: Sellers of magical trinkets and charms.
-- Upon Vellum :: Scribe, bookseller, and goods and services appealing to academic and artistic interests.  Veiz (wolf-folk) shopkeeper *Asoobelan Nayardain* "Naya" ensures the ink does not dry too soon.
+- Upon Vellum :: Scribe, bookseller, and goods and services appealing to academic and artistic interests.  Veiz (wolf-folk) shopkeeper *Asoobelan Nayardain* "Naya" ensures the ink does not dry too soon, while guiding her reiman (leopardfolk) assistant *Clarod Haldus* through his apprenticeship.
 
 ** Woolcross
 
