@@ -31,8 +31,8 @@ This is not a complete list!
 | Name     | Epithets  | Alignment | Lucky Number | Domain(s) | Portfolio                                     | Symbol                              |
 |----------+-----------+-----------+--------------+-----------+-----------------------------------------------+-------------------------------------|
 | Astatel  |           | NG        |           70 | Grave     | guiding the souls of the dead                 | half-set sun over water             |
-| Eigas    |           | N         |           70 | Knowledge | grief, mourning, bereavement, remembrance     | three stacked stones                |
-| Isbirol  |           | LG        |           70 | Peace     | funeral rites, proper observance, hospitality | single lit candle                   |
+| Eigas    | Grieving  | N         |           70 | Knowledge | grief, mourning, bereavement, remembrance     | three stacked stones                |
+| Isbirol  | Decorous  | LG        |           70 | Peace     | funeral rites, proper observance, hospitality | single lit candle                   |
 | Marram   | Raucous   | CN        |           40 | Nature    | debauchery, indulgence                        | pomegranate dripping with juice     |
 | Okuz     | Vexatious | LE        |           70 | War       | succession, inheritance, biography, history   | bloody quill                        |
 | Unzarias |           | NE        |           70 | Trickery  | vengeance of the dead upon the living         | undulating snake                    |
